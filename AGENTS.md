@@ -41,6 +41,26 @@ conference programme, an invitation email, a journal page. Never infer a date, a
 series name, or an acceptance from context. If it cannot be evidenced, leave it out and say
 why. Prefer day-precise dates from programme PDFs over month-level guesses.
 
+## Who the site is for (Max, 2 December 2026)
+
+In this order: hiring committees and seminar hosts; applicants for the Collective Brains
+postdoctoral posts; press and policy readers. Students come after these. The first screen of
+the home page serves the first group: position, research agenda, strongest papers, CV.
+
+## Working arrangement (2 December 2026)
+
+Max asked the agent to manage and update the site. In practice:
+
+- **Publish directly:** technical fixes (metadata, links, accessibility, performance) and
+  factual updates that meet the evidence rule below. Report what went live.
+- **Show Max first:** design changes, new pages, and any new prose. Build them on a branch,
+  show screenshots, publish after his yes.
+- **Prose goes through the writer.** Reader-facing text longer than two sentences is drafted
+  with the hub's `copywrite` skill from a locked brief and checked against its sources.
+  Packets hold working material and stay out of this public repository.
+- **No third-party service** (analytics, fonts, embeds, forms) without Max's explicit yes.
+  Visitor statistics were raised on 2 December 2026 and are undecided.
+
 ## Settled decisions (do not re-litigate)
 
 - **No display serif.** A serif heading font was tried in Aug 2026 and reverted; headings stay
@@ -50,6 +70,9 @@ why. Prefer day-precise dates from programme PDFs over month-level guesses.
 - **`docs/` is committed on purpose.** It is generated output, but Pages serves it directly.
 - **No news archive page.** The home page's "Recent" block is the only news surface; a separate
   news page was removed as redundant.
+- **Quarto stays** (2 December 2026). Max chose a redesign within Quarto over a rebuild on
+  another stack, so he can still edit plain text files himself.
+- **Collective Brains has its own page** (2 December 2026), not only a news row.
 
 ## Housekeeping
 
