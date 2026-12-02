@@ -31,19 +31,22 @@ I am a Lecturer (Assistant Professor) in the [Department of Economics, Universit
 
 I study how culture and institutions shape economic and political development — and how they are, in turn, reshaped by markets, migration, and crises. My work combines large-scale historical data (newspapers, censuses, patents) with field experiments, spanning political economy, economic development, economic history, and cultural evolution.
 
-My research has been published in the *Journal of Political Economy* and is forthcoming in the *Journal of the European Economic Association*. Some of my earlier work appeared under my former name, Max Winkler.
+My research has been published in the *Journal of Political Economy* and the *Journal of the European Economic Association*. Some of my earlier work appeared under my former name, Max Winkler.
 
 ## Recent
 
 ::: {.news}
+- [Nov 2026]{.news-date} [The Collective Brains project is recruiting postdocs at **Exeter** ([two positions](https://econjobmarket.org/positions/13044)), **Harvard** ([economics and history](https://academicpositions.harvard.edu/postings/17094), [computational social science](https://academicpositions.harvard.edu/postings/17095)) and **NYU** ([economics and history](https://apply.interfolio.com/198107), [computational social science](https://apply.interfolio.com/198139)). Exeter and NYU have a target application date of 15 December 2026 and a final deadline of 15 January 2027.]{.news-body}
+- [Nov 2026]{.news-date} [“The Political Economy of Propaganda” (with Sebastian Ottinger) is published online in the *Journal of the European Economic Association*. [Journal](https://doi.org/10.1093/jeea/jvag069)]{.news-body}
 - [Oct 2026]{.news-date} [New version of "Doux Commerce" (with Itzchak Tzachi Raz), on how market integration reshapes culture in the historical U.S. [PDF](files/Posch_Raz_Doux_Commerce.pdf)]{.news-body}
-- [Jul 2026]{.news-date} ["The Political Economy of Propaganda" (with Sebastian Ottinger) accepted at the *Journal of the European Economic Association*. [PDF](files/Ottinger_Posch_PoliticalEconomyOfPropaganda_December_2025.pdf)]{.news-body}
 - [Apr 2026]{.news-date} ["How Cultural Diversity Drives Innovation" is out in the *Journal of Political Economy*, 134(4). [PDF](files/Posch_Schulz_Henrich_Cultural_Diversity_Innovation.pdf)]{.news-body}
 - [Jul 2025]{.news-date} ["Doux Commerce" (with Tzachi Raz) featured on [Marginal Revolution](https://marginalrevolution.com/marginalrevolution/2025/07/markets-culture-and-cooperation-in-1850-1920-u-s.html).]{.news-body}
 :::
 
 ## Upcoming talks
 
+<!-- Stellenbosch: 25 January agreed in the host correspondence on
+     11 November 2026 and reconfirmed on 19 November 2026. -->
 <!-- March 2027 dates verified from invitation and acceptance email threads,
      7 Oct 2026: UC Merced, "Possible seminar visit in March?" (28–30 Sep);
      UCLA, "UCLA visit in March?" (26–28 Sep); Berkeley, "Berkeley Political
@@ -53,6 +56,7 @@ My research has been published in the *Journal of Political Economy* and is fort
      afternoon; weekday and March 2027 itinerary resolve early 2026 typos. -->
 
 ::: {.news}
+- [25 Jan 2027]{.news-date} [Economics Seminar, Stellenbosch University]{.news-body}
 - [9 Mar 2027]{.news-date} [Economic History Seminar, University of California, Davis]{.news-body}
 - [10 Mar 2027]{.news-date} [Seminar, University of California, Merced]{.news-body}
 - [11 Mar 2027]{.news-date} [Seminar, UCLA Anderson School of Management]{.news-body}

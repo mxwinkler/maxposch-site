@@ -23,10 +23,10 @@ Using a surname-based measure of cultural diversity in U.S. counties from 1850 t
 :::
 
 ::: {.paper}
-[The Political Economy of Propaganda: Evidence from U.S. Newspapers](files/Ottinger_Posch_PoliticalEconomyOfPropaganda_December_2025.pdf){.paper-title}
+[The Political Economy of Propaganda: Evidence from US Newspapers](https://doi.org/10.1093/jeea/jvag069){.paper-title}
 
 ::: {.paper-meta}
-with [Sebastian Ottinger](https://sites.google.com/view/sebastian-ottinger/) · [Journal of the European Economic Association]{.paper-venue}, accepted
+with [Sebastian Ottinger](https://sites.google.com/view/sebastian-ottinger/) · [Journal of the European Economic Association]{.paper-venue}, 2026, jvag069 · Published online 4 November 2026
 :::
 
 ::: {.paper-summary}
@@ -34,7 +34,7 @@ Can racial outrage in the media be manufactured by elites for political gain? Us
 :::
 
 ::: {.paper-links}
-[PDF](files/Ottinger_Posch_PoliticalEconomyOfPropaganda_December_2025.pdf) [Replication package](https://zenodo.org/records/21452316) [Broadstreet](https://www.broadstreet.blog/p/bad-ngrams)
+[PDF](files/Ottinger_Posch_PoliticalEconomyOfPropaganda_December_2025.pdf) [Journal](https://doi.org/10.1093/jeea/jvag069) [Replication package](https://zenodo.org/records/23100698) [Broadstreet](https://www.broadstreet.blog/p/bad-ngrams)
 :::
 :::
 

@@ -11,6 +11,7 @@ Upcoming talks are listed on the [home page](index.qmd).
 
 ## 2026
 
+- 7 Oct — Stigler Center Affiliate Fellows Workshop, Chicago Booth (online)
 - Sep — ASREC Europe Conference, Venice
 - Sep — 12th WZB Conference on Migration and Diversity, Berlin
 - Sep — Stigler Center Affiliate Fellows Conference, Chicago Booth
