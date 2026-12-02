@@ -83,6 +83,8 @@ Max asked the agent to manage and update the site. In practice:
   named `download-<file>`. Google Search Console is verified by `google9656610ec11ab900.html`
   at the site root; deleting that file drops the verification. Both dashboards sit behind
   Max's accounts, so ask him for figures.
+  Max confirmed on 2 December 2026 that GoatCounter recorded a test visit. His own Firefox
+  runs an ad blocker, so his visits from there are probably not counted.
 - **Bio and photo for hosts and press, work-in-progress descriptions.** Deferred by Max on
   2 December 2026 to a later iteration.
 - **Slava Savitskiy's link** on the research page: restore when his site's certificate is fixed.
