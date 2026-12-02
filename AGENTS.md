@@ -74,6 +74,16 @@ Max asked the agent to manage and update the site. In practice:
   another stack, so he can still edit plain text files himself.
 - **Collective Brains has its own page** (2 December 2026), not only a news row.
 
+## Backlog (agreed with Max, not yet done)
+
+- **Paper explainers.** Max would rather have a short video explaining each paper than a
+  representative figure (2 December 2026). Left for a later iteration.
+- **Visitor statistics.** Undecided between Google Search Console, GoatCounter, both or none.
+- **Host and press kit, work-in-progress descriptions.** Raised on 2 December 2026; waiting
+  for Max's view.
+- **Slava Savitskiy's link** on the research page: restore when his site's certificate is fixed.
+- **Recruitment notice and positions list** come down after 30 April 2027.
+
 ## Housekeeping
 
 This directory lives in OneDrive. Git and a syncing folder are an uneasy pair: if `.git` ever

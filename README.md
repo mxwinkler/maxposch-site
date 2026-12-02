@@ -48,6 +48,7 @@ the custom domain on the next deploy.
 | `custom-dark.scss` | The dark palette only; it overrides the colour names defined in `custom.scss` |
 | `_person-schema.html` | Structured data on the home page (name, former name, employer, profiles) |
 | `robots.txt` | Points search engines at the sitemap, which Quarto generates |
+| `scripts/` | Maintenance tools, not part of the site (`pdf_shrink_maps.py`) |
 | `files/` | PDFs: papers, slides, CV |
 | `images/` | Headshot (`max.jpg` for link previews, `max-440.jpg` on the page) and favicon |
 | `docs/` | Rendered output — generated, but committed because Pages serves it |
@@ -82,10 +83,21 @@ the custom domain on the next deploy.
 Replace the file in `files/` keeping the same filename, then `quarto render` and push.
 Keeping the name stable means existing links elsewhere on the web keep working.
 
-Watch PDF size: the JPE working paper was 68 MB until its appendix maps — pure vector
-county polygons — were rasterised to 300 dpi PNGs in the LaTeX source. If a paper PDF
-is tens of megabytes, the fix belongs in the figure pipeline (rasterise or simplify
-geometry), not in PDF compression, which cannot shrink vector paths.
+Watch PDF size. The JPE paper's weight is its appendix maps. They were first vector county
+polygons (68 MB), then rasterised to PNG in the LaTeX source (16 MB). On 2 December 2026 the
+34 map images were reduced to 256-colour palettes at unchanged resolution with
+`scripts/pdf_shrink_maps.py` (8.4 MB): text, fonts, links and metadata are untouched, the
+extracted text is byte-identical, and the rendered pages differ by under 0.1 on a 0–255
+scale. The script needs `pikepdf`, `pillow` and poppler's `pdfimages`:
+
+```bash
+python scripts/pdf_shrink_maps.py IN.pdf OUT.pdf 100000   # 100000 = no resolution cap
+```
+
+Use it only on PDFs whose images are flat-colour maps or charts; a palette would damage
+photographs. Lowering resolution does not help these maps: resampled edges compress worse
+than the originals. If a PDF is heavy because of vector paths, the fix belongs in the figure
+pipeline (rasterise or simplify geometry), not in PDF compression.
 
 ## Gotchas
 
