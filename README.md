@@ -60,6 +60,9 @@ the custom domain on the next deploy.
 - **Upcoming talks live in `_upcoming-talks.md`**, which both the home page and `talks.qmd`
   include, so each talk is entered once. When a talk passes, move its row to the year list in
   `talks.qmd`; keep that list newest-first within each year.
+- **Dated content carries a review date** beside it, on one line:
+  `<!-- review-by: YYYY-MM-DD what to do then -->`. The weekly sweep raises it when due. The
+  comment shows in the public page source, so keep it neutral.
 - **Every page has a `description`** in its front matter. It feeds search results and link
   previews and is hidden on the page itself.
 - **Dates**: month + year (`Apr 2026`) for news; day-precise ranges

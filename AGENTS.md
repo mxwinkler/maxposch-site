@@ -2,7 +2,9 @@
 
 Personal academic website of Max Posch (Quarto → GitHub Pages).
 Read `README.md` first for structure, conventions, and the deploy mechanics; this file
-covers only what an agent needs beyond that.
+covers only what an agent needs beyond that. The step-by-step procedure (working from the
+GitHub head, the sweep, the publish script, reading the statistics) is in Max's hub skill
+`website`; the rules in this file override it.
 
 **Canonical path:** `~/Library/CloudStorage/OneDrive-UniversityofExeter/maxposch-site`
 (`~/OneDrive - University of Exeter/…` is a symlink to the same folder. Use the canonical
@@ -82,13 +84,15 @@ Max asked the agent to manage and update the site. In practice:
   (`_stats.html`, site code `maxposch`) counts page views and each PDF download as an event
   named `download-<file>`. Google Search Console is verified by `google9656610ec11ab900.html`
   at the site root; deleting that file drops the verification. Both dashboards sit behind
-  Max's accounts, so ask him for figures.
+  Max's accounts: read them in the built-in browser once he has signed in there, never by
+  typing a credential.
   Max confirmed on 2 December 2026 that GoatCounter recorded a test visit. His own Firefox
   runs an ad blocker, so his visits from there are probably not counted.
 - **Bio and photo for hosts and press, work-in-progress descriptions.** Deferred by Max on
   2 December 2026 to a later iteration.
 - **Slava Savitskiy's link** on the research page: restore when his site's certificate is fixed.
-- **Recruitment notice and positions list** come down after 30 April 2027.
+- **Recruitment notice and positions list** come down after 30 April 2027; the Exeter and
+  NYU rows change after 15 January 2027. Both dates carry `review-by` comments in `index.qmd`.
 
 ## Housekeeping
 
