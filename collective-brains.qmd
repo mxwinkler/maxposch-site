@@ -27,7 +27,7 @@ The project is an interdisciplinary collaboration across Exeter, NYU, UMass Amhe
 
 ## Postdoctoral positions
 
-We are recruiting six postdoctoral researchers, two each at Exeter, Harvard and NYU, for 36-month posts starting on 1 July 2027, in two profiles: empirical economics and history, and computational social science. Postdocs will help shape research questions and lead papers, and can develop their own research alongside the project. We encourage applicants to apply to every post and location that fits them.
+We are recruiting six postdoctoral researchers, two each at Exeter, Harvard and NYU, for 36-month posts starting on 1 July 2027, in two profiles: applied economists and computational social scientists. Postdocs will help shape research questions and lead papers, and can develop their own research alongside the project. We encourage applicants to apply to every post and location that fits them.
 
 <!-- Posts, deadlines and links read from the five adverts on 2 December 2026.
      Remove this section, and the home-page notice, when the last deadline
@@ -37,7 +37,7 @@ We are recruiting six postdoctoral researchers, two each at Exeter, Harvard and 
 [University of Exeter]{.position-where}
 
 ::: {}
-Economics, history and creativity
+Economist
 
 [Target date 15 December 2026, final deadline 15 January 2027 · [Apply on EconJobMarket](https://econjobmarket.org/positions/13044)]{.funding-detail}
 :::
@@ -47,7 +47,7 @@ Economics, history and creativity
 [New York University]{.position-where}
 
 ::: {}
-Economics, history and creativity
+Economist
 
 [Target date 15 December 2026, final deadline 15 January 2027 · [Apply on Interfolio](https://apply.interfolio.com/198107)]{.funding-detail}
 :::
@@ -57,7 +57,7 @@ Economics, history and creativity
 [New York University]{.position-where}
 
 ::: {}
-Computational social science
+Computational social scientist
 
 [Target date 15 December 2026, final deadline 15 January 2027 · [Apply on Interfolio](https://apply.interfolio.com/198139)]{.funding-detail}
 :::
@@ -67,7 +67,7 @@ Computational social science
 [Harvard University]{.position-where}
 
 ::: {}
-Economics, history and creativity
+Economist
 
 [Deadline 31 March 2027 · [Apply on EconJobMarket](https://econjobmarket.org/positions/13062)]{.funding-detail}
 :::
@@ -77,7 +77,7 @@ Economics, history and creativity
 [Harvard University]{.position-where}
 
 ::: {}
-Computational social science
+Computational social scientist
 
 [Deadline 30 April 2027 · [Apply on EconJobMarket](https://econjobmarket.org/positions/13061)]{.funding-detail}
 :::

@@ -48,6 +48,8 @@ the custom domain on the next deploy.
 | `custom-dark.scss` | The dark palette only; it overrides the colour names defined in `custom.scss` |
 | `_person-schema.html` | Structured data on the home page (name, former name, employer, profiles) |
 | `robots.txt` | Points search engines at the sitemap, which Quarto generates |
+| `_stats.html` | GoatCounter visitor statistics on every page, including PDF download counts |
+| `google9656610ec11ab900.html` | Google Search Console ownership file; keep it |
 | `scripts/` | Maintenance tools, not part of the site (`pdf_shrink_maps.py`) |
 | `files/` | PDFs: papers, slides, CV |
 | `images/` | Headshot (`max.jpg` for link previews, `max-440.jpg` on the page) and favicon |

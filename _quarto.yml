@@ -8,6 +8,7 @@ project:
     - CNAME
     - .nojekyll
     - robots.txt
+    - google9656610ec11ab900.html
     - images/
 
 website:
@@ -57,3 +58,4 @@ format:
     lang: en-GB
     canonical-url: true
     link-external-newwindow: true
+    include-after-body: _stats.html

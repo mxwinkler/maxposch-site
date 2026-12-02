@@ -1,0 +1,11 @@
+<!-- Visitor statistics: GoatCounter (no cookies, no personal data). -->
+<script data-goatcounter="https://maxposch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+// Count each PDF download as an event named "download-<file>".
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href$=".pdf"]');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  var file = a.getAttribute('href').split('/').pop();
+  window.goatcounter.count({ path: 'download-' + file, title: 'PDF download: ' + file, event: true });
+});
+</script>

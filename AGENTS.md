@@ -78,10 +78,11 @@ Max asked the agent to manage and update the site. In practice:
 
 - **Paper explainers.** Max would rather have a short video explaining each paper than a
   representative figure (2 December 2026). Left for a later iteration.
-- **Visitor statistics.** Max approved both Google Search Console and GoatCounter on
-  2 December 2026. Each needs an account only he can create: Search Console gives a
-  verification file to commit at the site root; GoatCounter gives a site code for its script.
-  When wiring GoatCounter, tag the PDF links so downloads are counted.
+- **Visitor statistics.** Wired on 2 December 2026 with Max's approval. GoatCounter
+  (`_stats.html`, site code `maxposch`) counts page views and each PDF download as an event
+  named `download-<file>`. Google Search Console is verified by `google9656610ec11ab900.html`
+  at the site root; deleting that file drops the verification. Both dashboards sit behind
+  Max's accounts, so ask him for figures.
 - **Bio and photo for hosts and press, work-in-progress descriptions.** Deferred by Max on
   2 December 2026 to a later iteration.
 - **Slava Savitskiy's link** on the research page: restore when his site's certificate is fixed.
