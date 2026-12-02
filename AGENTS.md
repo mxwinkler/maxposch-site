@@ -83,7 +83,8 @@ Max asked the agent to manage and update the site. In practice:
 - **Visitor statistics.** Wired on 2 December 2026 with Max's approval. GoatCounter
   (`_stats.html`, site code `maxposch`) counts page views and each PDF download as an event
   named `download-<file>`. Google Search Console is verified by `google9656610ec11ab900.html`
-  at the site root; deleting that file drops the verification. Both dashboards sit behind
+  at the site root; deleting that file drops the verification. The sitemap was submitted there on
+  2 December 2026 and read successfully (5 pages discovered). Both dashboards sit behind
   Max's accounts: read them in the built-in browser once he has signed in there, never by
   typing a credential.
   Max confirmed on 2 December 2026 that GoatCounter recorded a test visit. His own Firefox
