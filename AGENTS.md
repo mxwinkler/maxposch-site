@@ -59,7 +59,7 @@ Max asked the agent to manage and update the site. In practice:
   with the hub's `copywrite` skill from a locked brief and checked against its sources.
   Packets hold working material and stay out of this public repository.
 - **No third-party service** (analytics, fonts, embeds, forms) without Max's explicit yes.
-  Visitor statistics were raised on 2 December 2026 and are undecided.
+  Approved so far (Max, 2 December 2026): Google Search Console and GoatCounter, both.
 
 ## Settled decisions (do not re-litigate)
 
@@ -78,9 +78,12 @@ Max asked the agent to manage and update the site. In practice:
 
 - **Paper explainers.** Max would rather have a short video explaining each paper than a
   representative figure (2 December 2026). Left for a later iteration.
-- **Visitor statistics.** Undecided between Google Search Console, GoatCounter, both or none.
-- **Host and press kit, work-in-progress descriptions.** Raised on 2 December 2026; waiting
-  for Max's view.
+- **Visitor statistics.** Max approved both Google Search Console and GoatCounter on
+  2 December 2026. Each needs an account only he can create: Search Console gives a
+  verification file to commit at the site root; GoatCounter gives a site code for its script.
+  When wiring GoatCounter, tag the PDF links so downloads are counted.
+- **Bio and photo for hosts and press, work-in-progress descriptions.** Deferred by Max on
+  2 December 2026 to a later iteration.
 - **Slava Savitskiy's link** on the research page: restore when his site's certificate is fixed.
 - **Recruitment notice and positions list** come down after 30 April 2027.
 
