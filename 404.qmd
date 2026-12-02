@@ -1,0 +1,11 @@
+---
+title: "Page not found"
+description: "This page does not exist on maxposch.com."
+---
+
+This page does not exist. It may have moved when the site was reorganised.
+
+- [Home](/index.html)
+- [Research](/research.html), including papers and replication packages
+- [Talks](/talks.html)
+- [CV](/files/CV-Max-Posch.pdf)

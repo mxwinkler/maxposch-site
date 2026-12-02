@@ -1,5 +1,6 @@
 ---
 title: "Talks"
+description: "Seminar and conference presentations by Max Posch since 2022."
 ---
 
 <!-- 2025–26 from email records (confirmed by Max, Aug 2026); earlier years

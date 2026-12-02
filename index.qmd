@@ -25,6 +25,9 @@ about:
       text: CV
       href: files/CV-Max-Posch.pdf
       target: _blank
+description: "Max Posch is a Lecturer (Assistant Professor) in Economics at the University of Exeter. He studies how culture and institutions shape economic and political development."
+image-alt: "Portrait of Max Posch"
+include-in-header: _person-schema.html
 ---
 
 I am a Lecturer (Assistant Professor) in the [Department of Economics, University of Exeter](http://business-school.exeter.ac.uk/about/departments/economics/). My other affiliations include: research associate at [Harvard University's Culture, Cognition, Coevolution Lab](https://coevolution.fas.harvard.edu/current-lab-members), and affiliate fellow at the [University of Chicago Booth School of Business's Stigler Center](https://www.chicagobooth.edu/research/stigler/research/affiliate-fellows/current-cohort). I hold a PhD in economics from the University of Zurich.

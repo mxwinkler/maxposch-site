@@ -1,5 +1,6 @@
 ---
 title: "Research"
+description: "Publications, working papers and work in progress by Max Posch on culture, institutions, innovation and political economy, with PDFs and replication packages."
 ---
 
 I study how culture and institutions shape economic and political development, using large-scale historical data and field experiments.

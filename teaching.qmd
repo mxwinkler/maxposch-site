@@ -1,5 +1,6 @@
 ---
 title: "Teaching"
+description: "Courses taught by Max Posch at the University of Exeter, other teaching, and office hours."
 ---
 
 ## Courses at Exeter

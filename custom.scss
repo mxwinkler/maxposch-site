@@ -141,3 +141,9 @@ h2 {
 .about-entity .about-link {
   border-color: #d3d9de;
 }
+
+// Page descriptions feed search engines and link previews; they are not
+// shown under the page title.
+#title-block-header .description {
+  display: none;
+}

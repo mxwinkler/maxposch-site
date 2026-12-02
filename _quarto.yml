@@ -7,11 +7,22 @@ project:
   resources:
     - CNAME
     - .nojekyll
+    - robots.txt
 
 website:
   title: "Max Posch"
+  site-url: https://maxposch.com
   search: false
   description: "Max Posch — Lecturer (Assistant Professor) in Economics, University of Exeter. Political economy, economic development, economic history, and cultural evolution."
+  favicon: images/favicon.svg
+  image: images/max.jpg
+  image-alt: "Portrait of Max Posch"
+  open-graph:
+    locale: en_GB
+    site-name: "Max Posch"
+  twitter-card:
+    card-style: summary
+    creator: "@_MaxPosch_"
   navbar:
     left:
       - href: index.qmd
@@ -38,4 +49,6 @@ format:
     grid:
       body-width: 1000px
     toc: false
+    lang: en-GB
+    canonical-url: true
     link-external-newwindow: true
