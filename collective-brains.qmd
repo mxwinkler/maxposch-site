@@ -1,0 +1,84 @@
+---
+title: "Collective Brains"
+description: "Collective Brains is a John Templeton Foundation project, 2027 to 2030, on why some places and periods produce bursts of creativity and innovation. Postdoctoral positions at Exeter, NYU and Harvard."
+---
+
+<!-- Prose drafted through the copywrite packet 2026-12-02-collective-brains-page
+     (writer draft, checked against the five adverts and the CV). Change the
+     text through a new brief, not by hand. -->
+
+::: {.page-intro}
+Why do some places and periods produce exceptional bursts of creativity and innovation? Collective Brains is a research project running from 2027 to 2030, funded by the John Templeton Foundation. I am co-principal investigator of the project, with Michael Muthukrishna of New York University.
+:::
+
+## What we study
+
+Building on the Collective Brain Framework, we will test cultural evolutionary hypotheses about the origins and nature of creativity. We will study how markets, social networks, religion and historical shocks shape it. The evidence is historical and comes from the United States, Europe, China and Greater Persia.
+
+## How we work
+
+We will analyse texts, patents, paintings and music, combining natural language processing and machine learning with historical expertise and empirical economics. The aim is to measure novelty and influence and to explain why creative activity varies across places and centuries.
+
+## Team and funding
+
+The project is an interdisciplinary collaboration across Exeter, NYU, UMass Amherst and Harvard, led by Max Posch (economist), Michael Muthukrishna (psychologist), Mohammad Atari (psychologist) and Joseph Henrich (anthropologist). We will work with historians, sociologists, data scientists, classicists, sinologists and digital humanists as the research requires. The John Templeton Foundation funds the project with $3.48m.
+
+## Postdoctoral positions
+
+We are recruiting postdoctoral researchers at Exeter, NYU and Harvard for 36-month posts starting on 1 July 2027, in two profiles: empirical economics and history, and computational social science. Postdocs will help shape research questions and lead papers, and can develop their own research alongside the project. We encourage applicants to apply to every post and location that fits them.
+
+<!-- Posts, deadlines and links read from the five adverts on 2 December 2026.
+     Remove this section, and the home-page notice, when the last deadline
+     (30 April 2027) has passed. -->
+
+::: {.funding-item .position}
+[University of Exeter]{.position-where}
+
+::: {}
+Economics, history and creativity
+
+[Target date 15 December 2026, final deadline 15 January 2027 · [Apply on EconJobMarket](https://econjobmarket.org/positions/13044)]{.funding-detail}
+:::
+:::
+
+::: {.funding-item .position}
+[New York University]{.position-where}
+
+::: {}
+Economics, history and creativity
+
+[Target date 15 December 2026, final deadline 15 January 2027 · [Apply on Interfolio](https://apply.interfolio.com/198107)]{.funding-detail}
+:::
+:::
+
+::: {.funding-item .position}
+[New York University]{.position-where}
+
+::: {}
+Computational social science
+
+[Target date 15 December 2026, final deadline 15 January 2027 · [Apply on Interfolio](https://apply.interfolio.com/198139)]{.funding-detail}
+:::
+:::
+
+::: {.funding-item .position}
+[Harvard University]{.position-where}
+
+::: {}
+Economics, history and creativity
+
+[Deadline 31 March 2027 · [Apply on EconJobMarket](https://econjobmarket.org/positions/13062)]{.funding-detail}
+:::
+:::
+
+::: {.funding-item .position}
+[Harvard University]{.position-where}
+
+::: {}
+Computational social science
+
+[Deadline 30 April 2027 · [Apply on EconJobMarket](https://econjobmarket.org/positions/13061)]{.funding-detail}
+:::
+:::
+
+For the Exeter posts, write to me at [m.posch@exeter.ac.uk](mailto:m.posch@exeter.ac.uk).

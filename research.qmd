@@ -3,11 +3,13 @@ title: "Research"
 description: "Publications, working papers and work in progress by Max Posch on culture, institutions, innovation and political economy, with PDFs and replication packages."
 ---
 
+::: {.page-intro}
 I study how culture and institutions shape economic and political development, using large-scale historical data and field experiments.
+:::
 
 ## Publications
 
-::: {.paper}
+::: {.paper #diversity-innovation}
 [How Cultural Diversity Drives Innovation: Surnames and Patents in U.S. History](https://www.journals.uchicago.edu/doi/10.1086/739323){.paper-title}
 
 ::: {.paper-meta}
@@ -21,9 +23,34 @@ Using a surname-based measure of cultural diversity in U.S. counties from 1850 t
 ::: {.paper-links}
 [PDF](files/Posch_Schulz_Henrich_Cultural_Diversity_Innovation.pdf) [Journal](https://www.journals.uchicago.edu/doi/10.1086/739323) [Replication package](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/EXE7CK) [Forbes](https://www.forbes.com/sites/stuartanderson/2023/10/18/immigration-and-diverse-populace-made-america-an-innovation-superpower/)
 :::
+
+<details class="paper-more">
+<summary>Abstract</summary>
+
+This paper examines the impact of cultural diversity on innovation. Focusing on the United States from 1850 to 1940, we develop a novel surname-based measure of cultural diversity and combine this with patent data. Leveraging quasi-random variation in counties' surname compositions driven by historical immigration, we find that rising diversity increased both the quantity and quality of innovation within counties and for individual inventors. Examining mechanisms, we provide evidence suggesting that greater surname diversity accelerated innovation both by expanding the range of ideas, skills and perspectives available for recombination and by fostering the diverse social interactions that facilitate idea sharing.
+
+</details>
+
+<details class="paper-more">
+<summary>Cite</summary>
+
+```bibtex
+@article{posch2026diversity,
+  author  = {Posch, Max and Schulz, Jonathan and Henrich, Joseph},
+  title   = {How Cultural Diversity Drives Innovation: Surnames and Patents in {U.S.} History},
+  journal = {Journal of Political Economy},
+  year    = {2026},
+  volume  = {134},
+  number  = {4},
+  pages   = {1245--1305},
+  doi     = {10.1086/739323}
+}
+```
+
+</details>
 :::
 
-::: {.paper}
+::: {.paper #propaganda}
 [The Political Economy of Propaganda: Evidence from US Newspapers](https://doi.org/10.1093/jeea/jvag069){.paper-title}
 
 ::: {.paper-meta}
@@ -37,11 +64,34 @@ Can racial outrage in the media be manufactured by elites for political gain? Us
 ::: {.paper-links}
 [PDF](files/Ottinger_Posch_PoliticalEconomyOfPropaganda_December_2025.pdf) [Journal](https://doi.org/10.1093/jeea/jvag069) [Replication package](https://zenodo.org/records/23100698) [Broadstreet](https://www.broadstreet.blog/p/bad-ngrams)
 :::
+
+<details class="paper-more">
+<summary>Abstract</summary>
+
+This study examines whether racial outrage in the media can result from the incentives of elites who seek to divide society for political gain, focusing on the late 19th century Southern United States. At this time, the Democratic Party had strong political incentives to incite racial outrage, and local Democratic elites exercised considerable influence over newspapers, the only mass media at the time. Using high-frequency historical newspaper data and difference-in-differences and triple-difference estimation strategies, we find evidence consistent with Democratic elites orchestrating a racist propaganda campaign to sway white voters. Supporting analyses are consistent with Democrats benefiting from anti-Black propaganda in the subsequent elections.
+
+</details>
+
+<details class="paper-more">
+<summary>Cite</summary>
+
+```bibtex
+@article{ottinger2026propaganda,
+  author  = {Ottinger, Sebastian and Posch, Max},
+  title   = {The Political Economy of Propaganda: Evidence from {US} Newspapers},
+  journal = {Journal of the European Economic Association},
+  year    = {2026},
+  pages   = {jvag069},
+  doi     = {10.1093/jeea/jvag069}
+}
+```
+
+</details>
 :::
 
 ## Working papers
 
-::: {.paper}
+::: {.paper #african-traditional-religion}
 [On the Importance of African Traditional Religion for Economic Behavior](files/Butinda_Lameke_Nunn_Posch_SanchezDeLaSierra_African_Traditional_Religion.pdf){.paper-title}
 
 ::: {.paper-meta}
@@ -55,9 +105,16 @@ Beer sellers in the eastern DRC overestimate the risk of theft and hold too litt
 ::: {.paper-links}
 [PDF](files/Butinda_Lameke_Nunn_Posch_SanchezDeLaSierra_African_Traditional_Religion.pdf) [BFI research summary](https://bfi.uchicago.edu/insight/research-summary/on-the-importance-of-african-traditional-religion-for-economic-behavior/)
 :::
+
+<details class="paper-more">
+<summary>Abstract</summary>
+
+Within the field of economics, despite being widespread, African traditional religions are often perceived as unimportant or ignored when studying economic decision-making. This study tests whether this presumption is correct. Using daily data on business decisions and performance of beer sellers in the eastern Democratic Republic of the Congo, we study the importance of traditional religious beliefs for economic behavior and outcomes. Beer sellers perceive the risk of theft in their shops to be higher than it actually is, leading them to hold lower inventories, more frequent stock-outs, and reduced profits. We facilitate randomly-timed access to commonly-used, but expensive rituals, which reduce the perceived risk of theft. We find evidence that the rituals partially correct the beliefs about the risk of theft for sellers who report believing in the ritual's efficacy. These sellers purchase more inventory, experience fewer stock-outs, and have larger sales, revenues, and profits. For sellers who do not believe in the ritual, we do not observe any of these same effects. The findings provide evidence of the importance of African traditional religions, demonstrating that they can influence behavior and outcomes that are important for economic development.
+
+</details>
 :::
 
-::: {.paper}
+::: {.paper #doux-commerce}
 [Doux Commerce](files/Posch_Raz_Doux_Commerce.pdf){.paper-title}
 
 ::: {.paper-meta}
@@ -71,9 +128,16 @@ How does market integration reshape culture? Studying U.S. railroad expansion (1
 ::: {.paper-links}
 [PDF](files/Posch_Raz_Doux_Commerce.pdf) [Marginal Revolution](https://marginalrevolution.com/marginalrevolution/2025/07/markets-culture-and-cooperation-in-1850-1920-u-s.html) [National Affairs](https://www.nationalaffairs.com/blog/detail/findings-a-daily-roundup/crossing-culture)
 :::
+
+<details class="paper-more">
+<summary>Abstract</summary>
+
+Can markets help create the cultural foundations for cooperation beyond the local community? We study U.S. market integration during railroad expansion, 1850-1920. Following domestic migrant families across censuses, we find that gaining rather than losing market access led to a rapid and persistent decline in parochial orientation, reflected in less locally distinctive names for their children. County-level analysis shows that market integration results in higher voter turnout, more trusting newspaper language, and greater diversity in family-related behaviors and religious denominations, suggesting greater impersonal prosociality and tolerance, while reliance on relatives for economic support declines. The decline in parochial orientation is stronger for migrants working in market-oriented industries. Together with newspaper evidence, this pattern suggests that exchange with strangers and interdependence with distant others contribute to these changes. Markets may therefore encourage a broader social orientation alongside reduced dependence on family and local ties.
+
+</details>
 :::
 
-::: {.paper}
+::: {.paper #disasters-norms}
 [Do Disasters Affect the Tightness of Social Norms?](files/Winkler_jmp.pdf){.paper-title}
 
 ::: {.paper-meta}
@@ -96,6 +160,14 @@ Combining data on conflicts, epidemics, and natural and economic disasters with 
 :::
 
 ::: {.paper}
+[Surname Relatedness and the Diffusion of Innovation]{.paper-title}
+
+::: {.paper-meta}
+with [Jonathan Schulz](https://sites.google.com/site/jonathanfschulz/) and [Joseph Henrich](https://henrich.fas.harvard.edu)
+:::
+:::
+
+::: {.paper}
 [Innovation and the Medieval Church]{.paper-title}
 
 ::: {.paper-meta}
@@ -104,6 +176,40 @@ with [Slava Savitskiy](https://www.vsavitskiy.com), [Joseph Henrich](https://hen
 
 ::: {.paper-links}
 [Slides](files/2024-05-23-slides-Savitskiy-Schulz-Posch-Henrich-Innovation-Church.pdf)
+:::
+:::
+
+## Funding
+
+<!-- Source: CV of 2 December 2026, Research Funding. -->
+
+::: {.funding-item}
+[2027–2030]{.funding-years}
+
+::: {}
+[Collective Brains: How Markets, Trade, Religions and Geography Drive Creativity](collective-brains.qmd)
+
+[John Templeton Foundation · Co-Principal Investigator, with Michael Muthukrishna (New York University) · $3.48m]{.funding-detail}
+:::
+:::
+
+::: {.funding-item}
+[2023–2026]{.funding-years}
+
+::: {}
+Religiosity: Evidence from 300 Years of U.S. Local Newspapers
+
+[British Academy/Leverhulme Small Research Grant, £10,000 (2024–2026), and Templeton Religion Trust Mini Grant, $10,000 (2023) · Principal Investigator]{.funding-detail}
+:::
+:::
+
+::: {.funding-item}
+[2022]{.funding-years}
+
+::: {}
+Psychological Change: Evidence from 300 Years of U.S. Local Newspapers
+
+[Mind Brain Behavior Initiative, Harvard University · with Joseph Henrich and Anke Becker · $50,000]{.funding-detail}
 :::
 :::
 

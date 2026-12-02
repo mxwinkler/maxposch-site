@@ -8,6 +8,7 @@ project:
     - CNAME
     - .nojekyll
     - robots.txt
+    - images/
 
 website:
   title: "Max Posch"
@@ -25,10 +26,10 @@ website:
     creator: "@_MaxPosch_"
   navbar:
     left:
-      - href: index.qmd
-        text: About
       - href: research.qmd
         text: Research
+      - href: collective-brains.qmd
+        text: Collective Brains
       - href: teaching.qmd
         text: Teaching
       - href: talks.qmd
@@ -41,11 +42,15 @@ website:
         href: mailto:m.posch@exeter.ac.uk
         aria-label: Email
   page-footer:
-    center: "Max Posch · m.posch@exeter.ac.uk"
+    left: "Max Posch · Department of Economics, University of Exeter"
+    right: "[m.posch@exeter.ac.uk](mailto:m.posch@exeter.ac.uk)"
 
 format:
   html:
-    theme: [cosmo, custom.scss]
+    theme:
+      light: [cosmo, custom.scss]
+      dark: [cosmo, custom.scss, custom-dark.scss]
+    respect-user-color-scheme: true
     grid:
       body-width: 1000px
     toc: false

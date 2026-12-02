@@ -5,19 +5,29 @@ description: "Courses taught by Max Posch at the University of Exeter, other tea
 
 ## Courses at Exeter
 
-**[Economics of Culture and Institutions (BEE3073)](https://ele.exeter.ac.uk/course/view.php?id=23512)**
+::: {.course}
+[Economics of Culture and Institutions (BEE3073)]{.course-title}
 
 This course uses a historical and political economy approach to study the evolution and comparative development of societies, focusing on the role of domestic institutions and culture.
 
-**Microeconomics II (BEE2025)**
+[[Course page on ELE](https://ele.exeter.ac.uk/course/view.php?id=23512) (Exeter login required)]{.course-meta}
+:::
+
+::: {.course}
+[Microeconomics II (BEE2025)]{.course-title}
 
 This undergraduate-level course is part one of a two-part series covering the foundations of microeconomics. It focuses on the consumer side of the economy (the theory of the consumer and pure exchange economies).
+:::
 
 ## Other teaching
 
-**[Programming Practices for Research in Economics](https://pp4rs.github.io/)**, co-taught with [Lachlan Deer](https://lachlandeer.github.io) and [Julian Langer](https://www.julianlanger.org/)
+::: {.course}
+[[Programming Practices for Research in Economics](https://pp4rs.github.io/)]{.course-title}
 
 This graduate-level course provides a state of the art toolkit in data science practices within academic research in economics and business.
+
+[Co-taught with [Lachlan Deer](https://lachlandeer.github.io) and [Julian Langer](https://www.julianlanger.org/)]{.course-meta}
+:::
 
 ## Office hours
 

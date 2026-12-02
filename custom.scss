@@ -1,149 +1,522 @@
 /*-- scss:defaults --*/
 
-$primary: #1c4e6b;
-$body-color: #2b2f33;
-$link-color: #1c4e6b;
+// Palette. The dark theme (custom-dark.scss) overrides these same names.
+$primary: #1c4e6b !default;
+$body-bg: #ffffff !default;
+$body-color: #23282d !default;
+$link-color: #1c4e6b !default;
+$mp-muted: #5a6570 !default; // dates, meta lines
+$mp-soft: #414a53 !default; // summaries
+$mp-rule: #e3e7ea !default; // hairlines and borders
+$mp-tint: #f2f6f8 !default; // call-out and hover backgrounds
+$mp-on-primary: #ffffff !default;
+
+// Headings stay on the system sans stack (settled, Aug 2026).
 $font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
   "Helvetica Neue", Arial, sans-serif;
-$headings-font-weight: 600;
-$navbar-bg: #ffffff;
-$navbar-fg: #2b2f33;
-$footer-bg: #ffffff;
+$font-size-root: 17px;
+$line-height-base: 1.62;
+$headings-font-weight: 650;
+$navbar-bg: $body-bg !default;
+$navbar-fg: $body-color !default;
+$navbar-hl: $primary !default;
+$footer-bg: $body-bg !default;
 
 /*-- scss:rules --*/
 
+// ---------- Page frame ----------
+
 .navbar {
-  border-bottom: 1px solid #e6e8ea;
+  border-bottom: 1px solid $mp-rule;
 }
 
 .navbar-brand {
   font-weight: 650;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.005em;
+}
+
+.navbar .nav-link {
+  font-size: 0.95rem;
 }
 
 main.content {
-  max-width: 46rem;
+  width: 100%;
+  max-width: 44rem;
   margin-inline: auto;
 }
 
-// Desktop only: Quarto stacks the trestles layout below 992px, where a
-// sticky, flex-basis-constrained entity column overlaps the body text.
-@media (min-width: 992px) {
-  div.quarto-about-trestles {
-    padding-top: 1.5em;
-  }
-
-  div.quarto-about-trestles .about-entity {
-    flex: 0 0 34%;
-    position: sticky;
-    top: 5rem;
-    align-self: flex-start;
-  }
-
-  div.quarto-about-trestles .about-contents {
-    border-left: none;
-    padding-left: 0;
-  }
-}
-
-a {
-  text-decoration-thickness: 1px;
-  text-decoration-color: rgba(28, 78, 107, 0.35);
-  text-underline-offset: 2px;
-}
-
-.paper-title,
-.about-link,
-.paper-links a {
-  text-decoration: none;
-}
-
-.paper-title:hover,
-.paper-links a:hover {
-  text-decoration: underline;
-}
-
-h3 {
-  font-size: 1.15rem;
-}
-
-.news ul {
-  list-style: none;
-  padding-left: 0;
-}
-
-.news li {
-  display: grid;
-  grid-template-columns: 8.5em 1fr;
-  margin-bottom: 0.5rem;
-}
-
-// Narrow screens: put the date on its own line so the text keeps a usable measure.
-@media (max-width: 575.98px) {
-  .news li {
-    grid-template-columns: 1fr;
-    row-gap: 0.1rem;
-    margin-bottom: 0.9rem;
-  }
-}
-
-h2 {
-  border-bottom: none;
-  margin-top: 2.2rem;
-  font-size: 1.35rem;
-}
-
-.paper {
-  margin-bottom: 1.7rem;
-}
-
-.paper-title {
-  font-weight: 600;
-  font-size: 1.02rem;
-}
-
-.paper-meta {
-  font-size: 0.92rem;
-  color: #5a6570;
-  margin: 0.1rem 0;
-}
-
-.paper-venue {
-  font-style: italic;
-  font-weight: 600;
-}
-
-.paper-summary {
-  font-size: 0.95rem;
-  color: #46505a;
-  margin: 0.25rem 0 0.2rem 0;
-}
-
-.paper-links {
-  font-size: 0.88rem;
-}
-
-.paper-links a {
-  margin-right: 0.9rem;
-}
-
-.news-date {
-  color: #5a6570;
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-  padding-right: 1rem;
-}
-
-.press-list li {
-  margin-bottom: 0.4rem;
-}
-
-.about-entity .about-link {
-  border-color: #d3d9de;
+.nav-footer {
+  border-top: 1px solid $mp-rule;
+  color: $mp-muted;
+  font-size: 0.85rem;
+  margin-top: 4rem;
 }
 
 // Page descriptions feed search engines and link previews; they are not
 // shown under the page title.
 #title-block-header .description {
   display: none;
+}
+
+#title-block-header .title {
+  font-size: 2rem;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.4rem;
+}
+
+// ---------- Type ----------
+
+a {
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba($link-color, 0.35);
+  text-underline-offset: 2.5px;
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+// Section headings read as labels above a hairline, so paper titles
+// stay the most prominent text on a page.
+h2 {
+  border-bottom: none;
+  border-top: 1px solid $mp-rule;
+  padding-top: 1.1rem;
+  margin-top: 2.8rem;
+  margin-bottom: 1.1rem;
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: $mp-muted;
+}
+
+h3 {
+  font-size: 1.08rem;
+}
+
+.page-intro {
+  font-size: 1.08rem;
+  color: $mp-soft;
+}
+
+// ---------- Home: hero ----------
+
+// The home page shows the name inside the hero, beside the photo, so the
+// standard title block is hidden there.
+.home #title-block-header {
+  display: none;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  column-gap: 1.9rem;
+  row-gap: 1.3rem;
+  align-items: center;
+  margin-top: 1.4rem;
+}
+
+.hero-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.hero-name {
+  font-size: 2.3rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0 0 0.45rem 0;
+}
+
+.hero-role {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.hero-affil {
+  font-size: 0.92rem;
+  color: $mp-muted;
+  margin: 0.2rem 0 0 0;
+}
+
+.hero-links {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.hero-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0.7rem;
+  border: 1px solid $mp-rule;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  color: $body-color;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.hero-links a:hover {
+  background: $mp-tint;
+  border-color: $primary;
+}
+
+.hero-links a.primary {
+  background: $primary;
+  border-color: $primary;
+  color: $mp-on-primary;
+  font-weight: 600;
+}
+
+.hero-links a.primary:hover {
+  filter: brightness(1.12);
+}
+
+.lead-statement {
+  font-size: 1.22rem;
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  margin: 2rem 0 1rem 0;
+}
+
+@media (max-width: 575.98px) {
+  .hero {
+    grid-template-columns: 5.6rem 1fr;
+    column-gap: 1rem;
+    margin-top: 0.4rem;
+  }
+
+  .hero-name {
+    font-size: 1.7rem;
+  }
+
+  .hero-role {
+    font-size: 0.95rem;
+  }
+
+  .hero-affil {
+    font-size: 0.84rem;
+  }
+
+  .lead-statement {
+    font-size: 1.12rem;
+    margin-top: 1.5rem;
+  }
+}
+
+// ---------- Home: call-out ----------
+
+.notice {
+  background: $mp-tint;
+  border-left: 3px solid $primary;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.2rem;
+  margin: 1.8rem 0 2.8rem 0;
+  font-size: 0.97rem;
+}
+
+.notice p {
+  margin: 0;
+}
+
+.notice p + p {
+  margin-top: 0.55rem;
+}
+
+.notice-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 650;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: $primary;
+  margin-bottom: 0.3rem;
+}
+
+// ---------- Dated rows: news and talks ----------
+
+.news ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.news li {
+  display: grid;
+  grid-template-columns: 7.2em 1fr;
+  margin-bottom: 0.55rem;
+}
+
+.news.by-month li {
+  grid-template-columns: 4.2em 1fr;
+}
+
+.news-date {
+  color: $mp-muted;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  padding-right: 1rem;
+}
+
+// Narrow screens: put the date on its own line so the text keeps a usable measure.
+@media (max-width: 575.98px) {
+  .news:not(.by-month) li {
+    grid-template-columns: 1fr;
+    row-gap: 0.05rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .news-date {
+    font-size: 0.88rem;
+  }
+}
+
+.more-link {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-size: 0.93rem;
+}
+
+// Year headings on the talks page. Pandoc moves a heading's class to its
+// enclosing section, so the heading is reached through the section.
+section.talk-year > h3 {
+  font-size: 1.15rem;
+  font-weight: 650;
+  margin: 2rem 0 0.7rem 0;
+}
+
+// ---------- Papers ----------
+
+.paper {
+  margin-bottom: 2rem;
+  scroll-margin-top: 5rem;
+}
+
+.paper-title {
+  font-weight: 650;
+  font-size: 1.1rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+a.paper-title:hover {
+  text-decoration: underline;
+}
+
+.paper-meta {
+  font-size: 0.93rem;
+  color: $mp-muted;
+  margin: 0.2rem 0;
+}
+
+.paper-meta p,
+.paper-summary p,
+.paper-links p {
+  margin: 0;
+}
+
+.paper-venue {
+  font-style: italic;
+  font-weight: 600;
+  color: $body-color;
+}
+
+.paper-summary {
+  font-size: 0.97rem;
+  color: $mp-soft;
+  margin: 0.4rem 0 0.55rem 0;
+}
+
+.paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.paper-links p {
+  display: contents;
+}
+
+.paper-links a {
+  display: inline-block;
+  padding: 0.12rem 0.62rem;
+  border: 1px solid $mp-rule;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.paper-links a:hover {
+  background: $mp-tint;
+  border-color: $primary;
+}
+
+.paper > p {
+  margin-bottom: 0.1rem;
+}
+
+// Closed toggles sit side by side; an open one takes the full width.
+details.paper-more {
+  display: inline-block;
+  margin: 0.55rem 1.1rem 0 0;
+  font-size: 0.92rem;
+  vertical-align: top;
+}
+
+details.paper-more[open] {
+  display: block;
+  margin-right: 0;
+}
+
+details.paper-more > summary {
+  display: inline-block;
+  cursor: pointer;
+  color: $link-color;
+  font-size: 0.84rem;
+  list-style: none;
+}
+
+details.paper-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.paper-more > summary::before {
+  content: "+";
+  display: inline-block;
+  width: 0.9em;
+  font-weight: 600;
+}
+
+details.paper-more[open] > summary::before {
+  content: "\2212";
+}
+
+details.paper-more > summary:hover {
+  text-decoration: underline;
+}
+
+details.paper-more > :not(summary) {
+  margin-top: 0.45rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid $mp-rule;
+  color: $mp-soft;
+}
+
+details.paper-more pre {
+  font-size: 0.8rem;
+  margin-bottom: 0;
+}
+
+// Compact paper list on the home page.
+.paper-compact {
+  margin-bottom: 0.95rem;
+}
+
+.paper-compact .paper-title {
+  font-size: 1rem;
+}
+
+.paper-compact p {
+  margin: 0;
+}
+
+// ---------- Tables (funding, positions) ----------
+
+.plain-table table {
+  font-size: 0.93rem;
+  border-color: $mp-rule;
+}
+
+.plain-table thead th {
+  font-size: 0.76rem;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: $mp-muted;
+  border-bottom-width: 1px;
+}
+
+.plain-table td {
+  vertical-align: top;
+}
+
+.funding-item {
+  display: grid;
+  grid-template-columns: 7.2em 1fr;
+  margin-bottom: 0.9rem;
+}
+
+.funding-item.position {
+  grid-template-columns: 11em 1fr;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid $mp-rule;
+}
+
+.funding-item.position:first-of-type {
+  margin-top: 1.4rem;
+}
+
+.position-where {
+  font-weight: 600;
+}
+
+.funding-item p {
+  margin: 0;
+}
+
+.funding-years {
+  color: $mp-muted;
+  font-variant-numeric: tabular-nums;
+}
+
+.funding-detail {
+  font-size: 0.93rem;
+  color: $mp-muted;
+}
+
+@media (max-width: 575.98px) {
+  .funding-item,
+  .funding-item.position {
+    grid-template-columns: 1fr;
+  }
+}
+
+.press-list ul {
+  padding-left: 1.1rem;
+}
+
+.press-list li {
+  margin-bottom: 0.4rem;
+}
+
+// ---------- Teaching ----------
+
+.course {
+  margin-bottom: 1.5rem;
+}
+
+.course p {
+  margin-bottom: 0.3rem;
+}
+
+.course-title {
+  font-weight: 650;
+  font-size: 1.05rem;
+}
+
+.course-meta {
+  font-size: 0.9rem;
+  color: $mp-muted;
+}
+
+.course-title a {
+  font-weight: 650;
 }

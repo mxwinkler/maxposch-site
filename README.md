@@ -36,20 +36,29 @@ the custom domain on the next deploy.
 
 | File | Purpose |
 | --- | --- |
-| `_quarto.yml` | Site config: navigation, theme, output dir, page width |
-| `index.qmd` | Home — bio, Recent, Upcoming talks |
-| `research.qmd` | Publications, working papers, work in progress, press |
+| `_quarto.yml` | Site config: navigation, light and dark theme, metadata for search and link previews |
+| `index.qmd` | Home — name and position, research agenda, recruitment notice, selected papers, Recent, upcoming talks |
+| `research.qmd` | Publications, working papers, work in progress, funding, press |
+| `collective-brains.qmd` | The Collective Brains project and its postdoctoral positions |
 | `teaching.qmd` | Courses and office hours |
-| `talks.qmd` | Past talks by year (upcoming ones live on the home page) |
-| `custom.scss` | All styling on top of the `cosmo` theme |
+| `talks.qmd` | Upcoming talks, then past talks by year |
+| `_upcoming-talks.md` | The one list of upcoming talks, included by `index.qmd` and `talks.qmd` |
+| `404.qmd` | Page shown for a missing address |
+| `custom.scss` | All styling on top of the `cosmo` theme, and the light palette |
+| `custom-dark.scss` | The dark palette only; it overrides the colour names defined in `custom.scss` |
+| `_person-schema.html` | Structured data on the home page (name, former name, employer, profiles) |
+| `robots.txt` | Points search engines at the sitemap, which Quarto generates |
 | `files/` | PDFs: papers, slides, CV |
-| `images/` | Headshot |
+| `images/` | Headshot (`max.jpg` for link previews, `max-440.jpg` on the page) and favicon |
 | `docs/` | Rendered output — generated, but committed because Pages serves it |
 
 ## Conventions
 
-- **Upcoming talks go on the home page**, past talks on `talks.qmd`. When a talk passes,
-  move it across; keep `talks.qmd` newest-first within each year.
+- **Upcoming talks live in `_upcoming-talks.md`**, which both the home page and `talks.qmd`
+  include, so each talk is entered once. When a talk passes, move its row to the year list in
+  `talks.qmd`; keep that list newest-first within each year.
+- **Every page has a `description`** in its front matter. It feeds search results and link
+  previews and is hidden on the page itself.
 - **Dates**: month + year (`Apr 2026`) for news; day-precise ranges
   (`17–18 Sep 2026`) for upcoming talks. Use en dashes in ranges.
 - **News and talks rows** on the home page use the `.news` / `.news-date` /
@@ -58,7 +67,13 @@ the custom domain on the next deploy.
 - **Seminars** are named by their actual series where known ("Political Economy
   Seminar, University of Oxford"), not just "Seminar".
 - **Papers** on `research.qmd` follow: title → coauthors + venue → plain-language
-  summary → links (PDF, journal, replication package, press).
+  summary → links (PDF, journal, replication package, press) → abstract, copied verbatim
+  from the linked PDF → a BibTeX entry once published. Each paper has an id
+  (`#doux-commerce`) that the home page links to; keep the two in step.
+- **The recruitment notice** on the home page and the positions list on
+  `collective-brains.qmd` come down after the last deadline (30 April 2027).
+- **Colours** are named once at the top of `custom.scss` and overridden in
+  `custom-dark.scss`. Use the names, never a hex value, in a rule, or dark mode breaks.
 - Talks and dates should be traceable to a real source (a programme, an invitation
   email). Do not add an entry that cannot be evidenced.
 

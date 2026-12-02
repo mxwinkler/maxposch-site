@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+
+// Dark palette. Same names as custom.scss; every rule there picks these up.
+$primary: #8cc4e3;
+$body-bg: #11171c;
+$body-color: #dde3e8;
+$link-color: #8cc4e3;
+$mp-muted: #98a4af;
+$mp-soft: #bcc6cf;
+$mp-rule: #2a343d;
+$mp-tint: #18222a;
+$mp-on-primary: #0d1418;
+$navbar-bg: #11171c;
+$navbar-fg: #dde3e8;
+$navbar-hl: #8cc4e3;
+$footer-bg: #11171c;
+
+/*-- scss:rules --*/
+
+.hero-photo {
+  filter: brightness(0.94);
+}

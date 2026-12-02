@@ -1,45 +1,86 @@
 ---
 title: "Max Posch"
-image: images/max.jpg
-about:
-  template: trestles
-  image-shape: rounded
-  image-width: 14em
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:m.posch@exeter.ac.uk
-    - icon: twitter-x
-      text: "@_MaxPosch_"
-      href: https://twitter.com/_MaxPosch_
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/max-posch-3297a166
-    - icon: github
-      text: GitHub
-      href: https://github.com/mxwinkler
-    - icon: mortarboard-fill
-      text: Google Scholar
-      href: https://scholar.google.com/citations?user=GvWW34oAAAAJ
-    - icon: file-earmark-text
-      text: CV
-      href: files/CV-Max-Posch.pdf
-      target: _blank
+body-classes: home
 description: "Max Posch is a Lecturer (Assistant Professor) in Economics at the University of Exeter. He studies how culture and institutions shape economic and political development."
+image: images/max.jpg
 image-alt: "Portrait of Max Posch"
 include-in-header: _person-schema.html
 ---
 
-I am a Lecturer (Assistant Professor) in the [Department of Economics, University of Exeter](http://business-school.exeter.ac.uk/about/departments/economics/). My other affiliations include: research associate at [Harvard University's Culture, Cognition, Coevolution Lab](https://coevolution.fas.harvard.edu/current-lab-members), and affiliate fellow at the [University of Chicago Booth School of Business's Stigler Center](https://www.chicagobooth.edu/research/stigler/research/affiliate-fellows/current-cohort). I hold a PhD in economics from the University of Zurich.
+```{=html}
+<header class="hero">
+  <img class="hero-photo" src="images/max-440.jpg" alt="Portrait of Max Posch" width="440" height="433">
+  <div class="hero-text">
+    <h1 class="hero-name">Max Posch</h1>
+    <p class="hero-role">Lecturer (Assistant Professor) in Economics, University of Exeter</p>
+    <p class="hero-affil">Research Associate, Harvard University · Affiliate Fellow, Stigler Center, Chicago Booth</p>
+  </div>
+  <nav class="hero-links" aria-label="CV, contact and profiles">
+    <a class="primary" href="files/CV-Max-Posch.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text" aria-hidden="true"></i>CV</a>
+    <a href="mailto:m.posch@exeter.ac.uk"><i class="bi bi-envelope" aria-hidden="true"></i>Email</a>
+    <a href="https://scholar.google.com/citations?user=GvWW34oAAAAJ" target="_blank" rel="noopener"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i>Google Scholar</a>
+    <a href="https://x.com/_MaxPosch_" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i>X</a>
+    <a href="https://www.linkedin.com/in/max-posch-3297a166" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a>
+    <a href="https://github.com/mxwinkler" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a>
+  </nav>
+</header>
+```
 
-I study how culture and institutions shape economic and political development — and how they are, in turn, reshaped by markets, migration, and crises. My work combines large-scale historical data (newspapers, censuses, patents) with field experiments, spanning political economy, economic development, economic history, and cultural evolution.
+::: {.lead-statement}
+I study how culture and institutions shape economic and political development — and how they are, in turn, reshaped by markets, migration, and crises.
+:::
 
-My research has been published in the *Journal of Political Economy* and the *Journal of the European Economic Association*. Some of my earlier work appeared under my former name, Max Winkler.
+My work combines large-scale historical data (newspapers, censuses, patents) with field experiments, spanning political economy, economic development, economic history, and cultural evolution. My research has been published in the *Journal of Political Economy* and the *Journal of the European Economic Association*.
+
+I am a Lecturer (Assistant Professor) in the [Department of Economics, University of Exeter](https://business-school.exeter.ac.uk/economics/). My other affiliations include: research associate at [Harvard University's Culture, Cognition, Coevolution Lab](https://coevolution.fas.harvard.edu/current-lab-members), and affiliate fellow at the [University of Chicago Booth School of Business's Stigler Center](https://www.chicagobooth.edu/research/stigler/research/affiliate-fellows/current-cohort). I hold a PhD in economics from the University of Zurich. Some of my earlier work appeared under my former name, Max Winkler.
+
+::: {.notice}
+[Postdoctoral positions · Collective Brains]{.notice-label}
+
+We are recruiting six postdocs at **Exeter** ([economics](https://econjobmarket.org/positions/13044)), **Harvard** ([economics](https://econjobmarket.org/positions/13062) and [computational social science](https://econjobmarket.org/positions/13061)) and **NYU** ([economics](https://apply.interfolio.com/198107) and [computational social science](https://apply.interfolio.com/198139)). For Exeter and NYU, the target application date is 15 December 2026 and the final deadline is 15 January 2027.
+
+[About the project →](collective-brains.qmd)
+:::
+
+## Research
+
+::: {.paper-compact}
+[How Cultural Diversity Drives Innovation: Surnames and Patents in U.S. History](research.qmd#diversity-innovation){.paper-title}
+
+::: {.paper-meta}
+with Jonathan Schulz and Joseph Henrich · [Journal of Political Economy]{.paper-venue}, 2026
+:::
+:::
+
+::: {.paper-compact}
+[The Political Economy of Propaganda: Evidence from US Newspapers](research.qmd#propaganda){.paper-title}
+
+::: {.paper-meta}
+with Sebastian Ottinger · [Journal of the European Economic Association]{.paper-venue}, 2026
+:::
+:::
+
+::: {.paper-compact}
+[On the Importance of African Traditional Religion for Economic Behavior](research.qmd#african-traditional-religion){.paper-title}
+
+::: {.paper-meta}
+with Lewis D. Butinda, Aimable A. Lameke, Nathan Nunn, and Raul Sanchez de la Sierra · Reject & resubmit, [Econometrica]{.paper-venue}
+:::
+:::
+
+::: {.paper-compact}
+[Doux Commerce](research.qmd#doux-commerce){.paper-title}
+
+::: {.paper-meta}
+with Itzchak Tzachi Raz · Working paper, October 2026
+:::
+:::
+
+[All papers, abstracts and replication packages →](research.qmd){.more-link}
 
 ## Recent
 
 ::: {.news}
-- [Nov 2026]{.news-date} [We are recruiting six postdocs at **Exeter** ([economics](https://econjobmarket.org/positions/13044)), **Harvard** ([economics](https://econjobmarket.org/positions/13062) and [computational social science](https://econjobmarket.org/positions/13061)) and **NYU** ([economics](https://apply.interfolio.com/198107) and [computational social science](https://apply.interfolio.com/198139)). For Exeter and NYU, the target application date is 15 December 2026 and the final deadline is 15 January 2027.]{.news-body}
 - [Nov 2026]{.news-date} [“The Political Economy of Propaganda” (with Sebastian Ottinger) is published online in the *Journal of the European Economic Association*. [Journal](https://doi.org/10.1093/jeea/jvag069)]{.news-body}
 - [Oct 2026]{.news-date} [New version of "Doux Commerce" (with Itzchak Tzachi Raz), on how market integration reshapes culture in the historical U.S. [PDF](files/Posch_Raz_Doux_Commerce.pdf)]{.news-body}
 - [Apr 2026]{.news-date} ["How Cultural Diversity Drives Innovation" is out in the *Journal of Political Economy*, 134(4). [PDF](files/Posch_Schulz_Henrich_Cultural_Diversity_Innovation.pdf)]{.news-body}
@@ -48,23 +89,6 @@ My research has been published in the *Journal of Political Economy* and the *Jo
 
 ## Upcoming talks
 
-<!-- Stellenbosch: 25 January agreed in the host correspondence on
-     11 November 2026 and reconfirmed on 19 November 2026. -->
-<!-- March 2027 dates verified from invitation and acceptance email threads,
-     7 Oct 2026: UC Merced, "Possible seminar visit in March?" (28–30 Sep);
-     UCLA, "UCLA visit in March?" (26–28 Sep); Berkeley, "Berkeley Political
-     Economy / Economic History Seminar" (25–28 Sep); Stanford, "Seminar
-     invitation" (19–21 Aug). UC Davis: "Max Posch's Economic History
-     Seminar" (7–8 Oct 2026; Spark thread 248222), agreed Tuesday 9 March
-     afternoon; weekday and March 2027 itinerary resolve early 2026 typos. -->
+{{< include _upcoming-talks.md >}}
 
-::: {.news}
-- [25 Jan 2027]{.news-date} [Economics Seminar, Stellenbosch University]{.news-body}
-- [9 Mar 2027]{.news-date} [Economic History Seminar, University of California, Davis]{.news-body}
-- [10 Mar 2027]{.news-date} [Seminar, University of California, Merced]{.news-body}
-- [11 Mar 2027]{.news-date} [Seminar, UCLA Anderson School of Management]{.news-body}
-- [15 Mar 2027]{.news-date} [Political Economy / Economic History Seminar, University of California, Berkeley]{.news-body}
-- [17 Mar 2027]{.news-date} [Economic History Seminar, Stanford University]{.news-body}
-:::
-
-[Past talks →](talks.qmd)
+[Past talks →](talks.qmd){.more-link}

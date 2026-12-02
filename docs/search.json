@@ -4,21 +4,21 @@
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Economics of Culture and Institutions (BEE3073)\nThis course uses a historical and political economy approach to study the evolution and comparative development of societies, focusing on the role of domestic institutions and culture.\nMicroeconomics II (BEE2025)\nThis undergraduate-level course is part one of a two-part series covering the foundations of microeconomics. It focuses on the consumer side of the economy (the theory of the consumer and pure exchange economies)."
+    "text": "Economics of Culture and Institutions (BEE3073)\nThis course uses a historical and political economy approach to study the evolution and comparative development of societies, focusing on the role of domestic institutions and culture.\nCourse page on ELE (Exeter login required)\n\n\nMicroeconomics II (BEE2025)\nThis undergraduate-level course is part one of a two-part series covering the foundations of microeconomics. It focuses on the consumer side of the economy (the theory of the consumer and pure exchange economies)."
   },
   {
     "objectID": "teaching.html#courses-at-exeter",
     "href": "teaching.html#courses-at-exeter",
     "title": "Teaching",
     "section": "",
-    "text": "Economics of Culture and Institutions (BEE3073)\nThis course uses a historical and political economy approach to study the evolution and comparative development of societies, focusing on the role of domestic institutions and culture.\nMicroeconomics II (BEE2025)\nThis undergraduate-level course is part one of a two-part series covering the foundations of microeconomics. It focuses on the consumer side of the economy (the theory of the consumer and pure exchange economies)."
+    "text": "Economics of Culture and Institutions (BEE3073)\nThis course uses a historical and political economy approach to study the evolution and comparative development of societies, focusing on the role of domestic institutions and culture.\nCourse page on ELE (Exeter login required)\n\n\nMicroeconomics II (BEE2025)\nThis undergraduate-level course is part one of a two-part series covering the foundations of microeconomics. It focuses on the consumer side of the economy (the theory of the consumer and pure exchange economies)."
   },
   {
     "objectID": "teaching.html#other-teaching",
     "href": "teaching.html#other-teaching",
     "title": "Teaching",
     "section": "Other teaching",
-    "text": "Other teaching\nProgramming Practices for Research in Economics, co-taught with Lachlan Deer and Julian Langer\nThis graduate-level course provides a state of the art toolkit in data science practices within academic research in economics and business."
+    "text": "Other teaching\n\nProgramming Practices for Research in Economics\nThis graduate-level course provides a state of the art toolkit in data science practices within academic research in economics and business.\nCo-taught with Lachlan Deer and Julian Langer"
   },
   {
     "objectID": "teaching.html#office-hours",
@@ -39,21 +39,28 @@
     "href": "research.html#publications",
     "title": "Research",
     "section": "Publications",
-    "text": "Publications\n\nHow Cultural Diversity Drives Innovation: Surnames and Patents in U.S. History\n\nwith Jonathan Schulz and Joseph Henrich · Journal of Political Economy, 2026, 134(4): 1245–1305\n\n\nUsing a surname-based measure of cultural diversity in U.S. counties from 1850 to 1940, we show that rising diversity increased both the quantity and quality of innovation — by expanding the range of ideas available for recombination and fostering the social interactions that spread them.\n\n\nPDF Journal Replication package Forbes\n\n\n\nThe Political Economy of Propaganda: Evidence from US Newspapers\n\nwith Sebastian Ottinger · Journal of the European Economic Association, 2026, jvag069 · Published online 4 November 2026\n\n\nCan racial outrage in the media be manufactured by elites for political gain? Using high-frequency newspaper data from the late nineteenth-century U.S. South, we find evidence consistent with Democratic elites orchestrating a racist propaganda campaign through local newspapers — and benefiting from it at the polls.\n\n\nPDF Journal Replication package Broadstreet"
+    "text": "Publications\n\nHow Cultural Diversity Drives Innovation: Surnames and Patents in U.S. History\n\nwith Jonathan Schulz and Joseph Henrich · Journal of Political Economy, 2026, 134(4): 1245–1305\n\n\nUsing a surname-based measure of cultural diversity in U.S. counties from 1850 to 1940, we show that rising diversity increased both the quantity and quality of innovation — by expanding the range of ideas available for recombination and fostering the social interactions that spread them.\n\n\nPDF Journal Replication package Forbes\n\n\n\nAbstract\n\nThis paper examines the impact of cultural diversity on innovation. Focusing on the United States from 1850 to 1940, we develop a novel surname-based measure of cultural diversity and combine this with patent data. Leveraging quasi-random variation in counties’ surname compositions driven by historical immigration, we find that rising diversity increased both the quantity and quality of innovation within counties and for individual inventors. Examining mechanisms, we provide evidence suggesting that greater surname diversity accelerated innovation both by expanding the range of ideas, skills and perspectives available for recombination and by fostering the diverse social interactions that facilitate idea sharing.\n\n\n\nCite\n\n@article{posch2026diversity,\n  author  = {Posch, Max and Schulz, Jonathan and Henrich, Joseph},\n  title   = {How Cultural Diversity Drives Innovation: Surnames and Patents in {U.S.} History},\n  journal = {Journal of Political Economy},\n  year    = {2026},\n  volume  = {134},\n  number  = {4},\n  pages   = {1245--1305},\n  doi     = {10.1086/739323}\n}\n\n\n\nThe Political Economy of Propaganda: Evidence from US Newspapers\n\nwith Sebastian Ottinger · Journal of the European Economic Association, 2026, jvag069 · Published online 4 November 2026\n\n\nCan racial outrage in the media be manufactured by elites for political gain? Using high-frequency newspaper data from the late nineteenth-century U.S. South, we find evidence consistent with Democratic elites orchestrating a racist propaganda campaign through local newspapers — and benefiting from it at the polls.\n\n\nPDF Journal Replication package Broadstreet\n\n\n\nAbstract\n\nThis study examines whether racial outrage in the media can result from the incentives of elites who seek to divide society for political gain, focusing on the late 19th century Southern United States. At this time, the Democratic Party had strong political incentives to incite racial outrage, and local Democratic elites exercised considerable influence over newspapers, the only mass media at the time. Using high-frequency historical newspaper data and difference-in-differences and triple-difference estimation strategies, we find evidence consistent with Democratic elites orchestrating a racist propaganda campaign to sway white voters. Supporting analyses are consistent with Democrats benefiting from anti-Black propaganda in the subsequent elections.\n\n\n\nCite\n\n@article{ottinger2026propaganda,\n  author  = {Ottinger, Sebastian and Posch, Max},\n  title   = {The Political Economy of Propaganda: Evidence from {US} Newspapers},\n  journal = {Journal of the European Economic Association},\n  year    = {2026},\n  pages   = {jvag069},\n  doi     = {10.1093/jeea/jvag069}\n}"
   },
   {
     "objectID": "research.html#working-papers",
     "href": "research.html#working-papers",
     "title": "Research",
     "section": "Working papers",
-    "text": "Working papers\n\nOn the Importance of African Traditional Religion for Economic Behavior\n\nwith Lewis D. Butinda, Aimable A. Lameke, Nathan Nunn, and Raul Sanchez de la Sierra · Reject & resubmit, Econometrica\n\n\nBeer sellers in the eastern DRC overestimate the risk of theft and hold too little inventory as a result. Randomly-timed access to commonly-used protective rituals corrects these beliefs among sellers who believe in their efficacy — raising inventories, sales, and profits.\n\n\nPDF BFI research summary\n\n\n\nDoux Commerce\n\nwith Itzchak Tzachi Raz · October 2026\n\n\nHow does market integration reshape culture? Studying U.S. railroad expansion (1850–1920), we find that wider market access reduced parochial orientation, reflected in migrant families choosing less locally distinctive names for their children. County-level evidence points to greater trust and tolerance, alongside less reliance on relatives for economic support.\n\n\nPDF Marginal Revolution National Affairs\n\n\n\nDo Disasters Affect the Tightness of Social Norms?\n\nNew draft coming soon\n\n\nCombining data on conflicts, epidemics, and natural and economic disasters with global survey data, I show that disasters tighten social norms — an effect that can persist for decades and is transmitted to the next generation.\n\n\nPDF"
+    "text": "Working papers\n\nOn the Importance of African Traditional Religion for Economic Behavior\n\nwith Lewis D. Butinda, Aimable A. Lameke, Nathan Nunn, and Raul Sanchez de la Sierra · Reject & resubmit, Econometrica\n\n\nBeer sellers in the eastern DRC overestimate the risk of theft and hold too little inventory as a result. Randomly-timed access to commonly-used protective rituals corrects these beliefs among sellers who believe in their efficacy — raising inventories, sales, and profits.\n\n\nPDF BFI research summary\n\n\n\nAbstract\n\nWithin the field of economics, despite being widespread, African traditional religions are often perceived as unimportant or ignored when studying economic decision-making. This study tests whether this presumption is correct. Using daily data on business decisions and performance of beer sellers in the eastern Democratic Republic of the Congo, we study the importance of traditional religious beliefs for economic behavior and outcomes. Beer sellers perceive the risk of theft in their shops to be higher than it actually is, leading them to hold lower inventories, more frequent stock-outs, and reduced profits. We facilitate randomly-timed access to commonly-used, but expensive rituals, which reduce the perceived risk of theft. We find evidence that the rituals partially correct the beliefs about the risk of theft for sellers who report believing in the ritual’s efficacy. These sellers purchase more inventory, experience fewer stock-outs, and have larger sales, revenues, and profits. For sellers who do not believe in the ritual, we do not observe any of these same effects. The findings provide evidence of the importance of African traditional religions, demonstrating that they can influence behavior and outcomes that are important for economic development.\n\n\n\nDoux Commerce\n\nwith Itzchak Tzachi Raz · October 2026\n\n\nHow does market integration reshape culture? Studying U.S. railroad expansion (1850–1920), we find that wider market access reduced parochial orientation, reflected in migrant families choosing less locally distinctive names for their children. County-level evidence points to greater trust and tolerance, alongside less reliance on relatives for economic support.\n\n\nPDF Marginal Revolution National Affairs\n\n\n\nAbstract\n\nCan markets help create the cultural foundations for cooperation beyond the local community? We study U.S. market integration during railroad expansion, 1850-1920. Following domestic migrant families across censuses, we find that gaining rather than losing market access led to a rapid and persistent decline in parochial orientation, reflected in less locally distinctive names for their children. County-level analysis shows that market integration results in higher voter turnout, more trusting newspaper language, and greater diversity in family-related behaviors and religious denominations, suggesting greater impersonal prosociality and tolerance, while reliance on relatives for economic support declines. The decline in parochial orientation is stronger for migrants working in market-oriented industries. Together with newspaper evidence, this pattern suggests that exchange with strangers and interdependence with distant others contribute to these changes. Markets may therefore encourage a broader social orientation alongside reduced dependence on family and local ties.\n\n\n\nDo Disasters Affect the Tightness of Social Norms?\n\nNew draft coming soon\n\n\nCombining data on conflicts, epidemics, and natural and economic disasters with global survey data, I show that disasters tighten social norms — an effect that can persist for decades and is transmitted to the next generation.\n\n\nPDF"
   },
   {
     "objectID": "research.html#work-in-progress",
     "href": "research.html#work-in-progress",
     "title": "Research",
     "section": "Work in progress",
-    "text": "Work in progress\n\nCultural Change: Evidence from Three Centuries of U.S. Local Newspapers\n\n\nInnovation and the Medieval Church\n\nwith Slava Savitskiy, Joseph Henrich, and Jonathan Schulz\n\n\nSlides"
+    "text": "Work in progress\n\nCultural Change: Evidence from Three Centuries of U.S. Local Newspapers\n\n\nSurname Relatedness and the Diffusion of Innovation\n\nwith Jonathan Schulz and Joseph Henrich\n\n\n\nInnovation and the Medieval Church\n\nwith Slava Savitskiy, Joseph Henrich, and Jonathan Schulz\n\n\nSlides"
+  },
+  {
+    "objectID": "research.html#funding",
+    "href": "research.html#funding",
+    "title": "Research",
+    "section": "Funding",
+    "text": "Funding\n\n\n2027–2030\n\nCollective Brains: How Markets, Trade, Religions and Geography Drive Creativity\nJohn Templeton Foundation · Co-Principal Investigator, with Michael Muthukrishna (New York University) · $3.48m\n\n\n\n2023–2026\n\nReligiosity: Evidence from 300 Years of U.S. Local Newspapers\nBritish Academy/Leverhulme Small Research Grant, £10,000 (2024–2026), and Templeton Religion Trust Mini Grant, $10,000 (2023) · Principal Investigator\n\n\n\n2022\n\nPsychological Change: Evidence from 300 Years of U.S. Local Newspapers\nMind Brain Behavior Initiative, Harvard University · with Joseph Henrich and Anke Becker · $50,000"
   },
   {
     "objectID": "research.html#press",
@@ -63,66 +70,87 @@
     "text": "Press\n\n\nForbes — “Immigration and Diverse Populace Made America an Innovation Superpower” (October 2023)\nMarginal Revolution — on Doux Commerce (July 2025)\nNational Affairs — on Doux Commerce\nBroadstreet — on The Political Economy of Propaganda\nBecker Friedman Institute — research summary of On the Importance of African Traditional Religion for Economic Behavior"
   },
   {
+    "objectID": "collective-brains.html",
+    "href": "collective-brains.html",
+    "title": "Collective Brains",
+    "section": "",
+    "text": "Why do some places and periods produce exceptional bursts of creativity and innovation? Collective Brains is a research project running from 2027 to 2030, funded by the John Templeton Foundation. I am co-principal investigator of the project, with Michael Muthukrishna of New York University."
+  },
+  {
+    "objectID": "collective-brains.html#what-we-study",
+    "href": "collective-brains.html#what-we-study",
+    "title": "Collective Brains",
+    "section": "What we study",
+    "text": "What we study\nBuilding on the Collective Brain Framework, we will test cultural evolutionary hypotheses about the origins and nature of creativity. We will study how markets, social networks, religion and historical shocks shape it. The evidence is historical and comes from the United States, Europe, China and Greater Persia."
+  },
+  {
+    "objectID": "collective-brains.html#how-we-work",
+    "href": "collective-brains.html#how-we-work",
+    "title": "Collective Brains",
+    "section": "How we work",
+    "text": "How we work\nWe will analyse texts, patents, paintings and music, combining natural language processing and machine learning with historical expertise and empirical economics. The aim is to measure novelty and influence and to explain why creative activity varies across places and centuries."
+  },
+  {
+    "objectID": "collective-brains.html#team-and-funding",
+    "href": "collective-brains.html#team-and-funding",
+    "title": "Collective Brains",
+    "section": "Team and funding",
+    "text": "Team and funding\nThe project is an interdisciplinary collaboration across Exeter, NYU, UMass Amherst and Harvard, led by Max Posch (economist), Michael Muthukrishna (psychologist), Mohammad Atari (psychologist) and Joseph Henrich (anthropologist). We will work with historians, sociologists, data scientists, classicists, sinologists and digital humanists as the research requires. The John Templeton Foundation funds the project with $3.48m."
+  },
+  {
+    "objectID": "collective-brains.html#postdoctoral-positions",
+    "href": "collective-brains.html#postdoctoral-positions",
+    "title": "Collective Brains",
+    "section": "Postdoctoral positions",
+    "text": "Postdoctoral positions\nWe are recruiting postdoctoral researchers at Exeter, NYU and Harvard for 36-month posts starting on 1 July 2027, in two profiles: empirical economics and history, and computational social science. Postdocs will help shape research questions and lead papers, and can develop their own research alongside the project. We encourage applicants to apply to every post and location that fits them.\n\n\nUniversity of Exeter\n\nEconomics, history and creativity\nTarget date 15 December 2026, final deadline 15 January 2027 · Apply on EconJobMarket\n\n\n\nNew York University\n\nEconomics, history and creativity\nTarget date 15 December 2026, final deadline 15 January 2027 · Apply on Interfolio\n\n\n\nNew York University\n\nComputational social science\nTarget date 15 December 2026, final deadline 15 January 2027 · Apply on Interfolio\n\n\n\nHarvard University\n\nEconomics, history and creativity\nDeadline 31 March 2027 · Apply on EconJobMarket\n\n\n\nHarvard University\n\nComputational social science\nDeadline 30 April 2027 · Apply on EconJobMarket\n\n\nFor the Exeter posts, write to me at m.posch@exeter.ac.uk."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Max Posch",
     "section": "",
-    "text": "I am a Lecturer (Assistant Professor) in the Department of Economics, University of Exeter. My other affiliations include: research associate at Harvard University’s Culture, Cognition, Coevolution Lab, and affiliate fellow at the University of Chicago Booth School of Business’s Stigler Center. I hold a PhD in economics from the University of Zurich.\nI study how culture and institutions shape economic and political development — and how they are, in turn, reshaped by markets, migration, and crises. My work combines large-scale historical data (newspapers, censuses, patents) with field experiments, spanning political economy, economic development, economic history, and cultural evolution.\nMy research has been published in the Journal of Political Economy and the Journal of the European Economic Association. Some of my earlier work appeared under my former name, Max Winkler."
+    "text": "Lecturer (Assistant Professor) in Economics, University of Exeter\n    Research Associate, Harvard University · Affiliate Fellow, Stigler Center, Chicago Booth\n  \n  \n    CV\n    Email\n    Google Scholar\n    X\n    LinkedIn\n    GitHub\nMy work combines large-scale historical data (newspapers, censuses, patents) with field experiments, spanning political economy, economic development, economic history, and cultural evolution. My research has been published in the Journal of Political Economy and the Journal of the European Economic Association.\nI am a Lecturer (Assistant Professor) in the Department of Economics, University of Exeter. My other affiliations include: research associate at Harvard University’s Culture, Cognition, Coevolution Lab, and affiliate fellow at the University of Chicago Booth School of Business’s Stigler Center. I hold a PhD in economics from the University of Zurich. Some of my earlier work appeared under my former name, Max Winkler."
+  },
+  {
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "Max Posch",
+    "section": "Research",
+    "text": "Research\n\nHow Cultural Diversity Drives Innovation: Surnames and Patents in U.S. History\n\nwith Jonathan Schulz and Joseph Henrich · Journal of Political Economy, 2026\n\n\n\nThe Political Economy of Propaganda: Evidence from US Newspapers\n\nwith Sebastian Ottinger · Journal of the European Economic Association, 2026\n\n\n\nOn the Importance of African Traditional Religion for Economic Behavior\n\nwith Lewis D. Butinda, Aimable A. Lameke, Nathan Nunn, and Raul Sanchez de la Sierra · Reject & resubmit, Econometrica\n\n\n\nDoux Commerce\n\nwith Itzchak Tzachi Raz · Working paper, October 2026\n\n\nAll papers, abstracts and replication packages →"
   },
   {
     "objectID": "index.html#recent",
     "href": "index.html#recent",
     "title": "Max Posch",
     "section": "Recent",
-    "text": "Recent\n\n\nNov 2026 We are recruiting six postdocs at Exeter (economics), Harvard (economics and computational social science) and NYU (economics and computational social science). For Exeter and NYU, the target application date is 15 December 2026 and the final deadline is 15 January 2027.\nNov 2026 “The Political Economy of Propaganda” (with Sebastian Ottinger) is published online in the Journal of the European Economic Association. Journal\nOct 2026 New version of “Doux Commerce” (with Itzchak Tzachi Raz), on how market integration reshapes culture in the historical U.S. PDF\nApr 2026 “How Cultural Diversity Drives Innovation” is out in the Journal of Political Economy, 134(4). PDF\nJul 2025 “Doux Commerce” (with Tzachi Raz) featured on Marginal Revolution."
+    "text": "Recent\n\n\nNov 2026 “The Political Economy of Propaganda” (with Sebastian Ottinger) is published online in the Journal of the European Economic Association. Journal\nOct 2026 New version of “Doux Commerce” (with Itzchak Tzachi Raz), on how market integration reshapes culture in the historical U.S. PDF\nApr 2026 “How Cultural Diversity Drives Innovation” is out in the Journal of Political Economy, 134(4). PDF\nJul 2025 “Doux Commerce” (with Tzachi Raz) featured on Marginal Revolution."
   },
   {
     "objectID": "index.html#upcoming-talks",
     "href": "index.html#upcoming-talks",
     "title": "Max Posch",
     "section": "Upcoming talks",
-    "text": "Upcoming talks\n\n\n\n\n25 Jan 2027 Economics Seminar, Stellenbosch University\n9 Mar 2027 Economic History Seminar, University of California, Davis\n10 Mar 2027 Seminar, University of California, Merced\n11 Mar 2027 Seminar, UCLA Anderson School of Management\n15 Mar 2027 Political Economy / Economic History Seminar, University of California, Berkeley\n17 Mar 2027 Economic History Seminar, Stanford University\n\n\nPast talks →"
+    "text": "Upcoming talks\n\n\n\n25 Jan 2027 Economics Seminar, Stellenbosch University\n9 Mar 2027 Economic History Seminar, University of California, Davis\n10 Mar 2027 Seminar, University of California, Merced\n11 Mar 2027 Seminar, UCLA Anderson School of Management\n15 Mar 2027 Political Economy / Economic History Seminar, University of California, Berkeley\n17 Mar 2027 Economic History Seminar, Stanford University\n\n\nPast talks →"
   },
   {
     "objectID": "talks.html",
     "href": "talks.html",
     "title": "Talks",
     "section": "",
-    "text": "Upcoming talks are listed on the home page."
+    "text": "25 Jan 2027 Economics Seminar, Stellenbosch University\n9 Mar 2027 Economic History Seminar, University of California, Davis\n10 Mar 2027 Seminar, University of California, Merced\n11 Mar 2027 Seminar, UCLA Anderson School of Management\n15 Mar 2027 Political Economy / Economic History Seminar, University of California, Berkeley\n17 Mar 2027 Economic History Seminar, Stanford University"
   },
   {
-    "objectID": "talks.html#section",
-    "href": "talks.html#section",
+    "objectID": "talks.html#upcoming",
+    "href": "talks.html#upcoming",
     "title": "Talks",
-    "section": "2026",
-    "text": "2026\n\n7 Oct — Stigler Center Affiliate Fellows Workshop, Chicago Booth (online)\nSep — ASREC Europe Conference, Venice\nSep — 12th WZB Conference on Migration and Diversity, Berlin\nSep — Stigler Center Affiliate Fellows Conference, Chicago Booth\nJul — SIOE Annual Conference, INSEAD\nJun — Second City History and Economics Meeting, University of Birmingham\nJun — Workshop on Persistence and Cultural Transmission, Queen’s University Belfast\nJun — BSE Summer Forum, Economics of Institutions workshop, Barcelona\nMay — NICEP Conference, University of Nottingham\nApr — Department Seminar, Koç University\nApr — Department of Economics Seminar, University of Southern Denmark\nApr — Applied Economics Seminar, Queen Mary University of London\nMar — Economic History and Political Economy Seminar, University of York\nJan — Political Economy Seminar, University of Oxford"
+    "section": "",
+    "text": "25 Jan 2027 Economics Seminar, Stellenbosch University\n9 Mar 2027 Economic History Seminar, University of California, Davis\n10 Mar 2027 Seminar, University of California, Merced\n11 Mar 2027 Seminar, UCLA Anderson School of Management\n15 Mar 2027 Political Economy / Economic History Seminar, University of California, Berkeley\n17 Mar 2027 Economic History Seminar, Stanford University"
   },
   {
-    "objectID": "talks.html#section-1",
-    "href": "talks.html#section-1",
+    "objectID": "talks.html#past-talks",
+    "href": "talks.html#past-talks",
     "title": "Talks",
-    "section": "2025",
-    "text": "2025\n\nDec — ASREC Thematic Conference, Thessaloniki\nNov — Empirical Microeconomics Seminar, University of Cambridge\nNov — Transatlantic Political Economy Conference, King’s College London\nOct — Economics Seminar, King’s College London\nOct — Research Seminar, USI Lugano\nSep — Stigler Center Affiliate Fellows Conference, Chicago Booth\nJul — PPE Society First Annual Meeting, King’s College London\nJun — CEPR Workshop on Ethnicity, Identity and Conflict, UCLouvain\nMay — Workshop in Economic History, Uppsala University\nMay — Development and International Economics Seminar, Paris 1 Panthéon-Sorbonne\nMay — Bristol Applied Economics Meetings, University of Bristol\nMay — Deep-Rooted Factors in Comparative Development Conference, Brown University\nApr — Workshop on Cultural Economics and Economic History, TU Munich"
-  },
-  {
-    "objectID": "talks.html#section-2",
-    "href": "talks.html#section-2",
-    "title": "Talks",
-    "section": "2024",
-    "text": "2024\n\nNov — Seminar, University of Leicester\nOct — Economics of Innovation Workshop, University of Bristol\nOct — CAGE Seminar, University of Warwick\nSep — Advances with Field Experiments Conference, LSE\nSep — ASREC Europe Conference, Greece\nAug — EEA-ESEM Congress, Erasmus University Rotterdam\nJul — NBER Summer Institute\nJun — SIOE Annual Conference, University of Chicago\nJun — BSE Summer Forum, Barcelona\nJun — Calgary Workshop, Banff\nJun — ERINN Annual Conference, Venice\nMay — Workshop, ENS de Lyon\nMay — NICEP Conference, University of Nottingham\nMar — Workshop on Growth, History and Development, University of Southern Denmark\nMar — Department of Economics Seminar, University of Copenhagen\nMar — Seminar, Lund University\nFeb — Seminar, Newcastle University"
-  },
-  {
-    "objectID": "talks.html#section-3",
-    "href": "talks.html#section-3",
-    "title": "Talks",
-    "section": "2023",
-    "text": "2023\n\nDec — Seminar, CERGE-EI Prague\nJul — NBER Summer Institute\nJun — CEPR Workshop on Media, Technology, Politics, and Society, EIEF Rome\nMay — NICEP Conference, University of Nottingham\nMar — ASREC Conference, Boston\nMar — CEPR Conference on Big Counterfactuals of Macro-Political History\nMar — Economics of Media Bias Workshop, ifo Institute Munich\nFeb — SPSP Historical Psychology Preconference, Atlanta\nJan — ASSA Meetings, New Orleans"
-  },
-  {
-    "objectID": "talks.html#section-4",
-    "href": "talks.html#section-4",
-    "title": "Talks",
-    "section": "2022",
-    "text": "2022\n\nAug — EEA-ESEM Congress, Milan\nApr — ASREC Conference, Chapman University\nMar — Economics Seminar, NYU Stern\nFeb — Public Choice Seminar, George Mason University"
+    "section": "Past talks",
+    "text": "Past talks\n\n2026\n\n\n7 Oct Stigler Center Affiliate Fellows Workshop, Chicago Booth (online)\nSep ASREC Europe Conference, Venice\nSep 12th WZB Conference on Migration and Diversity, Berlin\nSep Stigler Center Affiliate Fellows Conference, Chicago Booth\nJul SIOE Annual Conference, INSEAD\nJun Second City History and Economics Meeting, University of Birmingham\nJun Workshop on Persistence and Cultural Transmission, Queen’s University Belfast\nJun BSE Summer Forum, Economics of Institutions workshop, Barcelona\nMay NICEP Conference, University of Nottingham\nApr Department Seminar, Koç University\nApr Department of Economics Seminar, University of Southern Denmark\nApr Applied Economics Seminar, Queen Mary University of London\nMar Economic History and Political Economy Seminar, University of York\nJan Political Economy Seminar, University of Oxford\n\n\n\n\n2025\n\n\nDec ASREC Thematic Conference, Thessaloniki\nNov Empirical Microeconomics Seminar, University of Cambridge\nNov Transatlantic Political Economy Conference, King’s College London\nOct Economics Seminar, King’s College London\nOct Research Seminar, USI Lugano\nSep Stigler Center Affiliate Fellows Conference, Chicago Booth\nJul PPE Society First Annual Meeting, King’s College London\nJun CEPR Workshop on Ethnicity, Identity and Conflict, UCLouvain\nMay Workshop in Economic History, Uppsala University\nMay Development and International Economics Seminar, Paris 1 Panthéon-Sorbonne\nMay Bristol Applied Economics Meetings, University of Bristol\nMay Deep-Rooted Factors in Comparative Development Conference, Brown University\nApr Workshop on Cultural Economics and Economic History, TU Munich\n\n\n\n\n2024\n\n\nNov Seminar, University of Leicester\nOct Economics of Innovation Workshop, University of Bristol\nOct CAGE Seminar, University of Warwick\nSep Advances with Field Experiments Conference, LSE\nSep ASREC Europe Conference, Greece\nAug EEA-ESEM Congress, Erasmus University Rotterdam\nJul NBER Summer Institute\nJun SIOE Annual Conference, University of Chicago\nJun BSE Summer Forum, Barcelona\nJun Calgary Workshop, Banff\nJun ERINN Annual Conference, Venice\nMay Workshop, ENS de Lyon\nMay NICEP Conference, University of Nottingham\nMar Workshop on Growth, History and Development, University of Southern Denmark\nMar Department of Economics Seminar, University of Copenhagen\nMar Seminar, Lund University\nFeb Seminar, Newcastle University\n\n\n\n\n2023\n\n\nDec Seminar, CERGE-EI Prague\nJul NBER Summer Institute\nJun CEPR Workshop on Media, Technology, Politics, and Society, EIEF Rome\nMay NICEP Conference, University of Nottingham\nMar ASREC Conference, Boston\nMar CEPR Conference on Big Counterfactuals of Macro-Political History\nMar Economics of Media Bias Workshop, ifo Institute Munich\nFeb SPSP Historical Psychology Preconference, Atlanta\nJan ASSA Meetings, New Orleans\n\n\n\n\n2022\n\n\nAug EEA-ESEM Congress, Milan\nApr ASREC Conference, Chapman University\nMar Economics Seminar, NYU Stern\nFeb Public Choice Seminar, George Mason University"
   }
 ]

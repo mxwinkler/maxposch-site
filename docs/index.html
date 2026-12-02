@@ -33,11 +33,16 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-1dc66110d5486d13b038f77f5bed072e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-1085d878db7409ccfe9176c273db0cdc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-cee0b12e9436dbea3bab69424fbaa1d8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-1085d878db7409ccfe9176c273db0cdc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -100,7 +105,178 @@ ul.task-list li input[type="checkbox"] {
 <link rel="canonical" href="https://maxposch.com/">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed home fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -119,12 +295,12 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">About</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./research.html"> 
 <span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./collective-brains.html"> 
+<span class="menu-text">Collective Brains</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./teaching.html"> 
@@ -148,6 +324,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -158,58 +335,91 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<div class="quarto-about-trestles">
-  <div class="about-entity">
-    <img src="images/max.jpg" alt="Portrait of Max Posch" class="about-image
-  rounded " style="width: 14em;">
+<main class="content" id="quarto-document-content">
+
+
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Max Posch</h1>
 </div>
+
 <div>
   <div class="description">
     Max Posch is a Lecturer (Assistant Professor) in Economics at the University of Exeter. He studies how culture and institutions shape economic and political development.
   </div>
 </div>
+
+
 <div class="quarto-title-meta">
+
+    
+  
+    
   </div>
+  
+
+
 </header>
-    <div class="about-links">
-  <a href="mailto:m.posch@exeter.ac.uk" class="about-link" rel="" target="">
-    <i class="bi bi-envelope"></i>
-     <span class="about-link-text">Email</span>
-  </a>
-  <a href="https://twitter.com/_MaxPosch_" class="about-link" rel="" target="">
-    <i class="bi bi-twitter-x"></i>
-     <span class="about-link-text"><span class="citation" data-cites="_MaxPosch_">@_MaxPosch_</span></span>
-  </a>
-  <a href="https://www.linkedin.com/in/max-posch-3297a166" class="about-link" rel="" target="">
-    <i class="bi bi-linkedin"></i>
-     <span class="about-link-text">LinkedIn</span>
-  </a>
-  <a href="https://github.com/mxwinkler" class="about-link" rel="" target="">
-    <i class="bi bi-github"></i>
-     <span class="about-link-text">GitHub</span>
-  </a>
-  <a href="https://scholar.google.com/citations?user=GvWW34oAAAAJ" class="about-link" rel="" target="">
-    <i class="bi bi-mortarboard-fill"></i>
-     <span class="about-link-text">Google Scholar</span>
-  </a>
-  <a href="/files/CV-Max-Posch.pdf" class="about-link" rel="" target="_blank">
-    <i class="bi bi-file-earmark-text"></i>
-     <span class="about-link-text">CV</span>
-  </a>
-</div>
+
+
+<header class="hero">
+  <img class="hero-photo" src="images/max-440.jpg" alt="Portrait of Max Posch" width="440" height="433">
+  <div class="hero-text">
+    <h1 class="hero-name">Max Posch</h1>
+    <p class="hero-role">Lecturer (Assistant Professor) in Economics, University of Exeter</p>
+    <p class="hero-affil">Research Associate, Harvard University · Affiliate Fellow, Stigler Center, Chicago Booth</p>
   </div>
-  <div class="about-contents"><main class="content" id="quarto-document-content">
-<p>I am a Lecturer (Assistant Professor) in the <a href="http://business-school.exeter.ac.uk/about/departments/economics/">Department of Economics, University of Exeter</a>. My other affiliations include: research associate at <a href="https://coevolution.fas.harvard.edu/current-lab-members">Harvard University’s Culture, Cognition, Coevolution Lab</a>, and affiliate fellow at the <a href="https://www.chicagobooth.edu/research/stigler/research/affiliate-fellows/current-cohort">University of Chicago Booth School of Business’s Stigler Center</a>. I hold a PhD in economics from the University of Zurich.</p>
-<p>I study how culture and institutions shape economic and political development — and how they are, in turn, reshaped by markets, migration, and crises. My work combines large-scale historical data (newspapers, censuses, patents) with field experiments, spanning political economy, economic development, economic history, and cultural evolution.</p>
-<p>My research has been published in the <em>Journal of Political Economy</em> and the <em>Journal of the European Economic Association</em>. Some of my earlier work appeared under my former name, Max Winkler.</p>
+  <nav class="hero-links" aria-label="CV, contact and profiles">
+    <a class="primary" href="files/CV-Max-Posch.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text" aria-hidden="true"></i>CV</a>
+    <a href="mailto:m.posch@exeter.ac.uk"><i class="bi bi-envelope" aria-hidden="true"></i>Email</a>
+    <a href="https://scholar.google.com/citations?user=GvWW34oAAAAJ" target="_blank" rel="noopener"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i>Google Scholar</a>
+    <a href="https://x.com/_MaxPosch_" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i>X</a>
+    <a href="https://www.linkedin.com/in/max-posch-3297a166" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a>
+    <a href="https://github.com/mxwinkler" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a>
+  </nav>
+</header>
+<div class="lead-statement">
+<p>I study how culture and institutions shape economic and political development — and how they are, in turn, reshaped by markets, migration, and crises.</p>
+</div>
+<p>My work combines large-scale historical data (newspapers, censuses, patents) with field experiments, spanning political economy, economic development, economic history, and cultural evolution. My research has been published in the <em>Journal of Political Economy</em> and the <em>Journal of the European Economic Association</em>.</p>
+<p>I am a Lecturer (Assistant Professor) in the <a href="https://business-school.exeter.ac.uk/economics/">Department of Economics, University of Exeter</a>. My other affiliations include: research associate at <a href="https://coevolution.fas.harvard.edu/current-lab-members">Harvard University’s Culture, Cognition, Coevolution Lab</a>, and affiliate fellow at the <a href="https://www.chicagobooth.edu/research/stigler/research/affiliate-fellows/current-cohort">University of Chicago Booth School of Business’s Stigler Center</a>. I hold a PhD in economics from the University of Zurich. Some of my earlier work appeared under my former name, Max Winkler.</p>
+<div class="notice">
+<p><span class="notice-label">Postdoctoral positions · Collective Brains</span></p>
+<p>We are recruiting six postdocs at <strong>Exeter</strong> (<a href="https://econjobmarket.org/positions/13044">economics</a>), <strong>Harvard</strong> (<a href="https://econjobmarket.org/positions/13062">economics</a> and <a href="https://econjobmarket.org/positions/13061">computational social science</a>) and <strong>NYU</strong> (<a href="https://apply.interfolio.com/198107">economics</a> and <a href="https://apply.interfolio.com/198139">computational social science</a>). For Exeter and NYU, the target application date is 15 December 2026 and the final deadline is 15 January 2027.</p>
+<p><a href="./collective-brains.html">About the project →</a></p>
+</div>
+<section id="research" class="level2">
+<h2 class="anchored" data-anchor-id="research">Research</h2>
+<div class="paper-compact">
+<p><a href="./research.html#diversity-innovation" class="paper-title">How Cultural Diversity Drives Innovation: Surnames and Patents in U.S. History</a></p>
+<div class="paper-meta">
+<p>with Jonathan Schulz and Joseph Henrich · <span class="paper-venue">Journal of Political Economy</span>, 2026</p>
+</div>
+</div>
+<div class="paper-compact">
+<p><a href="./research.html#propaganda" class="paper-title">The Political Economy of Propaganda: Evidence from US Newspapers</a></p>
+<div class="paper-meta">
+<p>with Sebastian Ottinger · <span class="paper-venue">Journal of the European Economic Association</span>, 2026</p>
+</div>
+</div>
+<div class="paper-compact">
+<p><a href="./research.html#african-traditional-religion" class="paper-title">On the Importance of African Traditional Religion for Economic Behavior</a></p>
+<div class="paper-meta">
+<p>with Lewis D. Butinda, Aimable A. Lameke, Nathan Nunn, and Raul Sanchez de la Sierra · Reject &amp; resubmit, <span class="paper-venue">Econometrica</span></p>
+</div>
+</div>
+<div class="paper-compact">
+<p><a href="./research.html#doux-commerce" class="paper-title">Doux Commerce</a></p>
+<div class="paper-meta">
+<p>with Itzchak Tzachi Raz · Working paper, October 2026</p>
+</div>
+</div>
+<p><a href="./research.html" class="more-link">All papers, abstracts and replication packages →</a></p>
+</section>
 <section id="recent" class="level2">
-<h2 data-anchor-id="recent">Recent</h2>
+<h2 class="anchored" data-anchor-id="recent">Recent</h2>
 <div class="news">
 <ul>
-<li><span class="news-date">Nov 2026</span> <span class="news-body">We are recruiting six postdocs at <strong>Exeter</strong> (<a href="https://econjobmarket.org/positions/13044">economics</a>), <strong>Harvard</strong> (<a href="https://econjobmarket.org/positions/13062">economics</a> and <a href="https://econjobmarket.org/positions/13061">computational social science</a>) and <strong>NYU</strong> (<a href="https://apply.interfolio.com/198107">economics</a> and <a href="https://apply.interfolio.com/198139">computational social science</a>). For Exeter and NYU, the target application date is 15 December 2026 and the final deadline is 15 January 2027.</span></li>
 <li><span class="news-date">Nov 2026</span> <span class="news-body">“The Political Economy of Propaganda” (with Sebastian Ottinger) is published online in the <em>Journal of the European Economic Association</em>. <a href="https://doi.org/10.1093/jeea/jvag069">Journal</a></span></li>
 <li><span class="news-date">Oct 2026</span> <span class="news-body">New version of “Doux Commerce” (with Itzchak Tzachi Raz), on how market integration reshapes culture in the historical U.S. <a href="files/Posch_Raz_Doux_Commerce.pdf">PDF</a></span></li>
 <li><span class="news-date">Apr 2026</span> <span class="news-body">“How Cultural Diversity Drives Innovation” is out in the <em>Journal of Political Economy</em>, 134(4). <a href="files/Posch_Schulz_Henrich_Cultural_Diversity_Innovation.pdf">PDF</a></span></li>
@@ -218,10 +428,13 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </section>
 <section id="upcoming-talks" class="level2">
-<h2 data-anchor-id="upcoming-talks">Upcoming talks</h2>
-<!-- Stellenbosch: 25 January agreed in the host correspondence on
-     11 November 2026 and reconfirmed on 19 November 2026. -->
-<!-- March 2027 dates verified from invitation and acceptance email threads,
+<h2 class="anchored" data-anchor-id="upcoming-talks">Upcoming talks</h2>
+<!-- Single source for upcoming talks: included by index.qmd and talks.qmd.
+     When a talk has passed, move its row to the year list in talks.qmd.
+
+     Stellenbosch: 25 January agreed in the host correspondence on
+     11 November 2026 and reconfirmed on 19 November 2026.
+     March 2027 dates verified from invitation and acceptance email threads,
      7 Oct 2026: UC Merced, "Possible seminar visit in March?" (28–30 Sep);
      UCLA, "UCLA visit in March?" (26–28 Sep); Berkeley, "Berkeley Political
      Economy / Economic History Seminar" (25–28 Sep); Stanford, "Seminar
@@ -238,15 +451,34 @@ ul.task-list li input[type="checkbox"] {
 <li><span class="news-date">17 Mar 2027</span> <span class="news-body">Economic History Seminar, Stanford University</span></li>
 </ul>
 </div>
-<p><a href="./talks.html">Past talks →</a></p>
+<p><a href="./talks.html" class="more-link">Past talks →</a></p>
 
 
 </section>
-</main></div>
-</div>
- <!-- /main -->
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -647,14 +879,14 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>Max Posch · Department of Economics, University of Exeter</p>
+</div>   
     <div class="nav-footer-center">
-<p>Max Posch · m.posch@exeter.ac.uk</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
     </div>
+    <div class="nav-footer-right">
+<p><a href="mailto:m.posch@exeter.ac.uk">m.posch@exeter.ac.uk</a></p>
+</div>
   </div>
 </footer>
 

@@ -8,76 +8,95 @@ description: "Seminar and conference presentations by Max Posch since 2022."
      workshop, internal Exeter seminar, ERINN Venice 2025 (attendance
      unconfirmed). -->
 
-Upcoming talks are listed on the [home page](index.qmd).
+## Upcoming
 
-## 2026
+{{< include _upcoming-talks.md >}}
 
-- 7 Oct — Stigler Center Affiliate Fellows Workshop, Chicago Booth (online)
-- Sep — ASREC Europe Conference, Venice
-- Sep — 12th WZB Conference on Migration and Diversity, Berlin
-- Sep — Stigler Center Affiliate Fellows Conference, Chicago Booth
-- Jul — SIOE Annual Conference, INSEAD
-- Jun — Second City History and Economics Meeting, University of Birmingham
-- Jun — Workshop on Persistence and Cultural Transmission, Queen's University Belfast
-- Jun — BSE Summer Forum, Economics of Institutions workshop, Barcelona
-- May — NICEP Conference, University of Nottingham
-- Apr — Department Seminar, Koç University
-- Apr — Department of Economics Seminar, University of Southern Denmark
-- Apr — Applied Economics Seminar, Queen Mary University of London
-- Mar — Economic History and Political Economy Seminar, University of York
-- Jan — Political Economy Seminar, University of Oxford
+## Past talks
 
-## 2025
 
-- Dec — ASREC Thematic Conference, Thessaloniki
-- Nov — Empirical Microeconomics Seminar, University of Cambridge
-- Nov — Transatlantic Political Economy Conference, King's College London
-- Oct — Economics Seminar, King's College London
-- Oct — Research Seminar, USI Lugano
-- Sep — Stigler Center Affiliate Fellows Conference, Chicago Booth
-- Jul — PPE Society First Annual Meeting, King's College London
-- Jun — CEPR Workshop on Ethnicity, Identity and Conflict, UCLouvain
-- May — Workshop in Economic History, Uppsala University
-- May — Development and International Economics Seminar, Paris 1 Panthéon-Sorbonne
-- May — Bristol Applied Economics Meetings, University of Bristol
-- May — Deep-Rooted Factors in Comparative Development Conference, Brown University
-- Apr — Workshop on Cultural Economics and Economic History, TU Munich
+### 2026 {.talk-year}
 
-## 2024
+::: {.news .by-month}
+- [7 Oct]{.news-date} [Stigler Center Affiliate Fellows Workshop, Chicago Booth (online)]{.news-body}
+- [Sep]{.news-date} [ASREC Europe Conference, Venice]{.news-body}
+- [Sep]{.news-date} [12th WZB Conference on Migration and Diversity, Berlin]{.news-body}
+- [Sep]{.news-date} [Stigler Center Affiliate Fellows Conference, Chicago Booth]{.news-body}
+- [Jul]{.news-date} [SIOE Annual Conference, INSEAD]{.news-body}
+- [Jun]{.news-date} [Second City History and Economics Meeting, University of Birmingham]{.news-body}
+- [Jun]{.news-date} [Workshop on Persistence and Cultural Transmission, Queen's University Belfast]{.news-body}
+- [Jun]{.news-date} [BSE Summer Forum, Economics of Institutions workshop, Barcelona]{.news-body}
+- [May]{.news-date} [NICEP Conference, University of Nottingham]{.news-body}
+- [Apr]{.news-date} [Department Seminar, Koç University]{.news-body}
+- [Apr]{.news-date} [Department of Economics Seminar, University of Southern Denmark]{.news-body}
+- [Apr]{.news-date} [Applied Economics Seminar, Queen Mary University of London]{.news-body}
+- [Mar]{.news-date} [Economic History and Political Economy Seminar, University of York]{.news-body}
+- [Jan]{.news-date} [Political Economy Seminar, University of Oxford]{.news-body}
+:::
 
-- Nov — Seminar, University of Leicester
-- Oct — Economics of Innovation Workshop, University of Bristol
-- Oct — CAGE Seminar, University of Warwick
-- Sep — Advances with Field Experiments Conference, LSE
-- Sep — ASREC Europe Conference, Greece
-- Aug — EEA-ESEM Congress, Erasmus University Rotterdam
-- Jul — NBER Summer Institute
-- Jun — SIOE Annual Conference, University of Chicago
-- Jun — BSE Summer Forum, Barcelona
-- Jun — Calgary Workshop, Banff
-- Jun — ERINN Annual Conference, Venice
-- May — Workshop, ENS de Lyon
-- May — NICEP Conference, University of Nottingham
-- Mar — Workshop on Growth, History and Development, University of Southern Denmark
-- Mar — Department of Economics Seminar, University of Copenhagen
-- Mar — Seminar, Lund University
-- Feb — Seminar, Newcastle University
 
-## 2023
+### 2025 {.talk-year}
 
-- Dec — Seminar, CERGE-EI Prague
-- Jul — NBER Summer Institute
-- Jun — CEPR Workshop on Media, Technology, Politics, and Society, EIEF Rome
-- May — NICEP Conference, University of Nottingham
-- Mar — ASREC Conference, Boston
-- Mar — CEPR Conference on Big Counterfactuals of Macro-Political History
-- Mar — Economics of Media Bias Workshop, ifo Institute Munich
-- Feb — SPSP Historical Psychology Preconference, Atlanta
-- Jan — ASSA Meetings, New Orleans
+::: {.news .by-month}
+- [Dec]{.news-date} [ASREC Thematic Conference, Thessaloniki]{.news-body}
+- [Nov]{.news-date} [Empirical Microeconomics Seminar, University of Cambridge]{.news-body}
+- [Nov]{.news-date} [Transatlantic Political Economy Conference, King's College London]{.news-body}
+- [Oct]{.news-date} [Economics Seminar, King's College London]{.news-body}
+- [Oct]{.news-date} [Research Seminar, USI Lugano]{.news-body}
+- [Sep]{.news-date} [Stigler Center Affiliate Fellows Conference, Chicago Booth]{.news-body}
+- [Jul]{.news-date} [PPE Society First Annual Meeting, King's College London]{.news-body}
+- [Jun]{.news-date} [CEPR Workshop on Ethnicity, Identity and Conflict, UCLouvain]{.news-body}
+- [May]{.news-date} [Workshop in Economic History, Uppsala University]{.news-body}
+- [May]{.news-date} [Development and International Economics Seminar, Paris 1 Panthéon-Sorbonne]{.news-body}
+- [May]{.news-date} [Bristol Applied Economics Meetings, University of Bristol]{.news-body}
+- [May]{.news-date} [Deep-Rooted Factors in Comparative Development Conference, Brown University]{.news-body}
+- [Apr]{.news-date} [Workshop on Cultural Economics and Economic History, TU Munich]{.news-body}
+:::
 
-## 2022
 
-- Aug — EEA-ESEM Congress, Milan
-- Apr — ASREC Conference, Chapman University
-- Mar — Economics Seminar, NYU Stern
-- Feb — Public Choice Seminar, George Mason University
+### 2024 {.talk-year}
+
+::: {.news .by-month}
+- [Nov]{.news-date} [Seminar, University of Leicester]{.news-body}
+- [Oct]{.news-date} [Economics of Innovation Workshop, University of Bristol]{.news-body}
+- [Oct]{.news-date} [CAGE Seminar, University of Warwick]{.news-body}
+- [Sep]{.news-date} [Advances with Field Experiments Conference, LSE]{.news-body}
+- [Sep]{.news-date} [ASREC Europe Conference, Greece]{.news-body}
+- [Aug]{.news-date} [EEA-ESEM Congress, Erasmus University Rotterdam]{.news-body}
+- [Jul]{.news-date} [NBER Summer Institute]{.news-body}
+- [Jun]{.news-date} [SIOE Annual Conference, University of Chicago]{.news-body}
+- [Jun]{.news-date} [BSE Summer Forum, Barcelona]{.news-body}
+- [Jun]{.news-date} [Calgary Workshop, Banff]{.news-body}
+- [Jun]{.news-date} [ERINN Annual Conference, Venice]{.news-body}
+- [May]{.news-date} [Workshop, ENS de Lyon]{.news-body}
+- [May]{.news-date} [NICEP Conference, University of Nottingham]{.news-body}
+- [Mar]{.news-date} [Workshop on Growth, History and Development, University of Southern Denmark]{.news-body}
+- [Mar]{.news-date} [Department of Economics Seminar, University of Copenhagen]{.news-body}
+- [Mar]{.news-date} [Seminar, Lund University]{.news-body}
+- [Feb]{.news-date} [Seminar, Newcastle University]{.news-body}
+:::
+
+
+### 2023 {.talk-year}
+
+::: {.news .by-month}
+- [Dec]{.news-date} [Seminar, CERGE-EI Prague]{.news-body}
+- [Jul]{.news-date} [NBER Summer Institute]{.news-body}
+- [Jun]{.news-date} [CEPR Workshop on Media, Technology, Politics, and Society, EIEF Rome]{.news-body}
+- [May]{.news-date} [NICEP Conference, University of Nottingham]{.news-body}
+- [Mar]{.news-date} [ASREC Conference, Boston]{.news-body}
+- [Mar]{.news-date} [CEPR Conference on Big Counterfactuals of Macro-Political History]{.news-body}
+- [Mar]{.news-date} [Economics of Media Bias Workshop, ifo Institute Munich]{.news-body}
+- [Feb]{.news-date} [SPSP Historical Psychology Preconference, Atlanta]{.news-body}
+- [Jan]{.news-date} [ASSA Meetings, New Orleans]{.news-body}
+:::
+
+
+### 2022 {.talk-year}
+
+::: {.news .by-month}
+- [Aug]{.news-date} [EEA-ESEM Congress, Milan]{.news-body}
+- [Apr]{.news-date} [ASREC Conference, Chapman University]{.news-body}
+- [Mar]{.news-date} [Economics Seminar, NYU Stern]{.news-body}
+- [Feb]{.news-date} [Public Choice Seminar, George Mason University]{.news-body}
+:::
