@@ -37,7 +37,7 @@ I am a Lecturer (Assistant Professor) in the [Department of Economics, Universit
 ::: {.notice}
 [Postdoctoral positions · Collective Brains]{.notice-label}
 
-We are recruiting six postdocs at **Exeter** ([economics](https://econjobmarket.org/positions/13044)), **Harvard** ([economics](https://econjobmarket.org/positions/13062) and [computational social science](https://econjobmarket.org/positions/13061)) and **NYU** ([economics](https://apply.interfolio.com/198107) and [computational social science](https://apply.interfolio.com/198139)). For Exeter and NYU, the target application date is 15 December 2026 and the final deadline is 15 January 2027.
+We are recruiting six postdocs at **Exeter** ([two economists](https://econjobmarket.org/positions/13044)), **Harvard** ([economist](https://econjobmarket.org/positions/13062) and [computational social scientist](https://econjobmarket.org/positions/13061)) and **NYU** ([economist](https://apply.interfolio.com/198107) and [computational social scientist](https://apply.interfolio.com/198139)). For Exeter and NYU, the target application date is 15 December 2026 and the final deadline is 15 January 2027.
 
 [About the project →](collective-brains.qmd)
 :::
